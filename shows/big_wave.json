@@ -1,0 +1,46 @@
+{
+ "title": "大幅度挥手与自由动作",
+ "说明": "wave.json 的大幅度版：肩滚转 ±60°、肩俯仰 ±30°、大臂 -60～+35°、小臂 ±45°、肘 30～65°。肩俯仰只在 |肩滚转| ≤ 40° 时动、动时肘 ≥ 25°（肩俯仰冲出会把肘甩起来）；肘不停在 72～76° 紧点。arm_test.py show --script ../shows/big_wave.json --max-deg 70 --max-speed 320。",
+ "accel": {"shoulder_roll": 425, "shoulder_pitch": 250, "elbow": 350, "upper_arm": 500, "forearm": 500},
+ "steps": [
+  {"at": 0.0,  "joint": "elbow",          "to": 60,  "speed": 90,  "note": "弯肘"},
+  {"at": 0.5,  "joint": "shoulder_pitch", "to": 30,  "speed": 70, "accel": 180,  "note": "抬手"},
+  {"at": 0.8,  "joint": "forearm",        "to": -45, "speed": 90,  "note": "转手腕"},
+
+  {"at": 2.4,  "joint": "upper_arm",      "to": 35,  "speed": 100, "note": "大幅挥手"},
+  {"at": 3.3,  "joint": "upper_arm",      "to": -60, "speed": 100},
+  {"at": 4.8,  "joint": "upper_arm",      "to": 35,  "speed": 100},
+  {"at": 6.3,  "joint": "upper_arm",      "to": -60, "speed": 100},
+  {"at": 7.8,  "joint": "upper_arm",      "to": 0,   "speed": 100},
+
+  {"at": 8.8,  "joint": "shoulder_roll",  "to": 60,  "speed": 110, "note": "整臂大弧（肩俯仰保持 +30°）"},
+  {"at": 10.1, "joint": "shoulder_roll",  "to": -60, "speed": 110},
+  {"at": 11.9, "joint": "shoulder_roll",  "to": 0,   "speed": 110},
+
+  {"at": 13.1, "joint": "elbow",          "to": 30,  "speed": 90,  "note": "放下伸展"},
+  {"at": 13.3, "joint": "shoulder_pitch", "to": -30, "speed": 65},
+  {"at": 13.5, "joint": "forearm",        "to": 45,  "speed": 100},
+
+  {"at": 15.2, "joint": "shoulder_roll",  "to": -55, "speed": 110, "note": "自由流动"},
+  {"at": 15.5, "joint": "elbow",          "to": 65,  "speed": 90},
+  {"at": 15.8, "joint": "upper_arm",      "to": 35,  "speed": 100},
+  {"at": 16.4, "joint": "forearm",        "to": -45, "speed": 100},
+  {"at": 16.7, "joint": "shoulder_roll",  "to": 35,  "speed": 110},
+  {"at": 17.2, "joint": "upper_arm",      "to": -60, "speed": 100},
+  {"at": 18.1, "joint": "shoulder_pitch", "to": 20,  "speed": 70, "accel": 180},
+  {"at": 18.3, "joint": "elbow",          "to": 35,  "speed": 90},
+  {"at": 19.3, "joint": "shoulder_roll",  "to": 0,   "speed": 110},
+  {"at": 19.6, "joint": "upper_arm",      "to": 0,   "speed": 100},
+  {"at": 19.8, "joint": "forearm",        "to": 0,   "speed": 100},
+  {"at": 20.3, "joint": "shoulder_pitch", "to": -25, "speed": 70},
+
+  {"at": 21.7, "joint": "shoulder_pitch", "to": 30,  "speed": 70, "accel": 180,  "note": "再挥一次"},
+  {"at": 21.9, "joint": "elbow",          "to": 65,  "speed": 90},
+  {"at": 23.1, "joint": "upper_arm",      "to": 35,  "speed": 100},
+  {"at": 24.1, "joint": "upper_arm",      "to": -60, "speed": 100},
+  {"at": 25.5, "joint": "upper_arm",      "to": 0,   "speed": 100},
+
+  {"at": 26.5, "joint": "shoulder_pitch", "to": 0,   "speed": 65,  "note": "收手"},
+  {"at": 27.7, "joint": "elbow",          "to": 10,  "speed": 90,  "note": "肩俯仰停稳后肘再放下"}
+ ]
+}

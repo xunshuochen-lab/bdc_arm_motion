@@ -1,0 +1,8 @@
+{
+  "_说明": "右手肘的关节模型参数（sim/fitted_arm.py 读）。plant：sim/joint_plant.py 的 StickSlipJoint 参数，来自 fit_hops.py 的拟合（延迟 15 ms 那一组）；gap_up / gap_dn、tau_dwell：静摩擦比动摩擦多出来的量和它随停住时间长起来的快慢（fit_elbow.md）；delay：输出到力矩的纯延迟，拟合的 15 ms 里再按闭环仿真和真机基线对比取 16 ms（8、12、16 ms 里 16 ms 最像真机）。poses：某个姿势下走着时的输出，往上 = up[0] + up[1]·(角度 − mid)、往下同理，只在 range 的角度范围里用拟合值。",
+  "plant": {"a": 11.34, "b": 5.26, "ws": 26.1, "gap_up": 680.0, "gap_dn": 680.0, "tau_dwell": 0.06, "gap_sigma": 0.3, "delay": 0.016, "noise_deg": 0.107},
+  "poses": {
+    "A": {"range": [84.0, 108.0], "mid": 96.0, "up": [1762.7, 8.05], "dn": [410.9, 2.02]},
+    "C": {"range": [43.0, 72.0], "mid": 57.5, "up": [1561.7, 0.0], "dn": [435.3, 0.0], "plant": {"gap_up": 1150.0}}
+  }
+}

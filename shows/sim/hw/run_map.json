@@ -1,0 +1,252 @@
+{
+ "title": "跑步摆臂（实机：第二只肩俯仰已换算）",
+ "说明": "肩俯仰 20、肘弯 90°，两只手的肩滚转 ±30 反相快速前后摆（每摆约 0.65 s）10 次，最后收回。 由 sim/sim_shows.py 生成，只在仿真里看过（sim/show_sim.py）。 sim/to_hw.py：第二只肩俯仰按 config/arm2/pitch_map.json 换成读数（同 show_merge.py --a2-pitch-map）。",
+ "a2_pitch_map": true,
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 700,
+  "a2_elbow": 1300,
+  "a2_upper_arm": 1300,
+  "a2_forearm": 1600,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_elbow": 1300,
+  "a4_upper_arm": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 90.0,
+   "speed": 136.0,
+   "note": "预备"
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_upper_arm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_forearm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 90.0,
+   "speed": 136.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_upper_arm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_forearm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.25,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 45.0,
+   "accel": 435
+  },
+  {
+   "at": 0.25,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 72.5
+  },
+  {
+   "at": 0.8,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 119.0,
+   "note": "跑！"
+  },
+  {
+   "at": 0.8,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 119.0
+  },
+  {
+   "at": 1.25,
+   "joint": "a2_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 1.25,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 1.91,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 1.91,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 2.57,
+   "joint": "a2_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 2.57,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 3.23,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 3.23,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 3.9,
+   "joint": "a2_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 3.9,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 4.56,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 4.56,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 5.22,
+   "joint": "a2_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 5.22,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 5.88,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 5.88,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 6.54,
+   "joint": "a2_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 6.54,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 7.21,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 7.21,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 140.0
+  },
+  {
+   "at": 7.87,
+   "joint": "a2_shoulder_roll",
+   "to": 0.0,
+   "speed": 119.0,
+   "note": "停"
+  },
+  {
+   "at": 7.87,
+   "joint": "a4_shoulder_roll",
+   "to": 0.0,
+   "speed": 119.0
+  },
+  {
+   "at": 8.52,
+   "joint": "a2_elbow",
+   "to": 45.0,
+   "speed": 136.0
+  },
+  {
+   "at": 8.52,
+   "joint": "a4_elbow",
+   "to": 45.0,
+   "speed": 136.0
+  },
+  {
+   "at": 9.06,
+   "joint": "a2_shoulder_pitch",
+   "to": 2.6,
+   "speed": 45.0,
+   "accel": 435
+  },
+  {
+   "at": 9.06,
+   "joint": "a4_shoulder_pitch",
+   "to": 10.0,
+   "speed": 72.5
+  },
+  {
+   "at": 9.37,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 136.0
+  },
+  {
+   "at": 9.37,
+   "joint": "a4_elbow",
+   "to": 10.0,
+   "speed": 136.0
+  }
+ ]
+}

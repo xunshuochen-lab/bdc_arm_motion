@@ -1,0 +1,2253 @@
+{
+ "title": "两只手臂：第四只手臂随机编排（大幅度）（快速联动） 9（第二只肩俯仰按真实角度换算） + 第四只手臂随机编排（大幅度）（快速联动） 9",
+ "说明": "show_merge.py 合成：第二只 arm2map_arm4_random_big_fast_mirror_9.json（晚 0 s）+ 第四只 arm4_random_big_fast_mirror_9.json（晚 0 s）。用 arm_test.py show --arm 24 运行，show_preview.py --arm 24 预览。 show_ua_limit.py：第二只大臂往里压到 -20° 以内（最负 -40°，负角度 ×0.50，两只一起压，速度、加速度按距离同比缩放）。",
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 700,
+  "a2_elbow": 1300,
+  "a2_upper_arm": 1300,
+  "a2_forearm": 1600,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_elbow": 1300,
+  "a4_upper_arm": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 70,
+   "speed": 130,
+   "note": "开始"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 70,
+   "speed": 130,
+   "note": "开始"
+  },
+  {
+   "at": 0.3,
+   "joint": "a2_forearm",
+   "to": -43,
+   "speed": 151
+  },
+  {
+   "at": 0.3,
+   "joint": "a4_forearm",
+   "to": -43,
+   "speed": 151
+  },
+  {
+   "at": 0.77,
+   "joint": "a2_shoulder_pitch",
+   "to": 19.4,
+   "speed": 50.3,
+   "accel": 435
+  },
+  {
+   "at": 0.77,
+   "joint": "a2_elbow",
+   "to": 26,
+   "speed": 130
+  },
+  {
+   "at": 0.77,
+   "joint": "a2_upper_arm",
+   "to": 28,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 0.77,
+   "joint": "a4_shoulder_pitch",
+   "to": 37,
+   "speed": 81
+  },
+  {
+   "at": 0.77,
+   "joint": "a4_elbow",
+   "to": 26,
+   "speed": 130
+  },
+  {
+   "at": 0.77,
+   "joint": "a4_upper_arm",
+   "to": 28,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 0.83,
+   "joint": "a2_shoulder_roll",
+   "to": 29,
+   "speed": 100
+  },
+  {
+   "at": 0.83,
+   "joint": "a2_forearm",
+   "to": 25,
+   "speed": 198
+  },
+  {
+   "at": 0.83,
+   "joint": "a4_shoulder_roll",
+   "to": 29,
+   "speed": 100
+  },
+  {
+   "at": 0.83,
+   "joint": "a4_forearm",
+   "to": 25,
+   "speed": 198
+  },
+  {
+   "at": 1.3,
+   "joint": "a2_shoulder_roll",
+   "to": 0,
+   "speed": 131
+  },
+  {
+   "at": 1.3,
+   "joint": "a2_upper_arm",
+   "to": 2,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 1.3,
+   "joint": "a4_shoulder_roll",
+   "to": 0,
+   "speed": 131
+  },
+  {
+   "at": 1.3,
+   "joint": "a4_upper_arm",
+   "to": 2,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 1.57,
+   "joint": "a2_elbow",
+   "to": 73,
+   "speed": 130
+  },
+  {
+   "at": 1.57,
+   "joint": "a2_forearm",
+   "to": -50,
+   "speed": 207
+  },
+  {
+   "at": 1.57,
+   "joint": "a4_elbow",
+   "to": 73,
+   "speed": 130
+  },
+  {
+   "at": 1.57,
+   "joint": "a4_forearm",
+   "to": -50,
+   "speed": 207
+  },
+  {
+   "at": 1.82,
+   "joint": "a2_upper_arm",
+   "to": 40,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 1.82,
+   "joint": "a2_shoulder_roll",
+   "to": 45,
+   "speed": 128
+  },
+  {
+   "at": 1.82,
+   "joint": "a4_upper_arm",
+   "to": 40,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 1.82,
+   "joint": "a4_shoulder_roll",
+   "to": 45,
+   "speed": 128
+  },
+  {
+   "at": 2.16,
+   "joint": "a2_elbow",
+   "to": 22,
+   "speed": 150
+  },
+  {
+   "at": 2.16,
+   "joint": "a4_elbow",
+   "to": 22,
+   "speed": 150
+  },
+  {
+   "at": 2.31,
+   "joint": "a2_forearm",
+   "to": 15,
+   "speed": 184
+  },
+  {
+   "at": 2.31,
+   "joint": "a4_forearm",
+   "to": 15,
+   "speed": 184
+  },
+  {
+   "at": 2.52,
+   "joint": "a2_upper_arm",
+   "to": 7,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 2.52,
+   "joint": "a2_shoulder_roll",
+   "to": -4,
+   "speed": 144
+  },
+  {
+   "at": 2.52,
+   "joint": "a4_upper_arm",
+   "to": 7,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 2.52,
+   "joint": "a4_shoulder_roll",
+   "to": -4,
+   "speed": 144
+  },
+  {
+   "at": 2.75,
+   "joint": "a2_elbow",
+   "to": 65,
+   "speed": 133
+  },
+  {
+   "at": 2.75,
+   "joint": "a4_elbow",
+   "to": 65,
+   "speed": 133
+  },
+  {
+   "at": 2.93,
+   "joint": "a2_forearm",
+   "to": -26,
+   "speed": 179
+  },
+  {
+   "at": 2.93,
+   "joint": "a4_forearm",
+   "to": -26,
+   "speed": 179
+  },
+  {
+   "at": 3.13,
+   "joint": "a2_shoulder_roll",
+   "to": 26,
+   "speed": 147
+  },
+  {
+   "at": 3.13,
+   "joint": "a2_upper_arm",
+   "to": 39,
+   "speed": 127.0,
+   "accel": 1300
+  },
+  {
+   "at": 3.13,
+   "joint": "a4_shoulder_roll",
+   "to": 26,
+   "speed": 147
+  },
+  {
+   "at": 3.13,
+   "joint": "a4_upper_arm",
+   "to": 39,
+   "speed": 127.0,
+   "accel": 1300
+  },
+  {
+   "at": 3.41,
+   "joint": "a2_forearm",
+   "to": 53,
+   "speed": 167
+  },
+  {
+   "at": 3.41,
+   "joint": "a2_elbow",
+   "to": 31,
+   "speed": 130
+  },
+  {
+   "at": 3.41,
+   "joint": "a4_forearm",
+   "to": 53,
+   "speed": 167
+  },
+  {
+   "at": 3.41,
+   "joint": "a4_elbow",
+   "to": 31,
+   "speed": 130
+  },
+  {
+   "at": 3.59,
+   "joint": "a2_upper_arm",
+   "to": -13.5,
+   "speed": 125.7,
+   "accel": 1034
+  },
+  {
+   "at": 3.59,
+   "joint": "a4_upper_arm",
+   "to": -13.5,
+   "speed": 125.7,
+   "accel": 1034
+  },
+  {
+   "at": 3.91,
+   "joint": "a2_shoulder_pitch",
+   "to": 51.1,
+   "speed": 97.3,
+   "accel": 717
+  },
+  {
+   "at": 3.91,
+   "joint": "a4_shoulder_pitch",
+   "to": 68,
+   "speed": 95
+  },
+  {
+   "at": 4.17,
+   "joint": "a2_forearm",
+   "to": -51,
+   "speed": 173
+  },
+  {
+   "at": 4.17,
+   "joint": "a4_forearm",
+   "to": -51,
+   "speed": 173
+  },
+  {
+   "at": 4.46,
+   "joint": "a2_upper_arm",
+   "to": 3,
+   "speed": 67.1,
+   "accel": 715
+  },
+  {
+   "at": 4.46,
+   "joint": "a4_upper_arm",
+   "to": 3,
+   "speed": 67.1,
+   "accel": 715
+  },
+  {
+   "at": 4.59,
+   "joint": "a2_shoulder_pitch",
+   "to": 18.7,
+   "speed": 82.0,
+   "accel": 708
+  },
+  {
+   "at": 4.59,
+   "joint": "a4_shoulder_pitch",
+   "to": 36,
+   "speed": 81
+  },
+  {
+   "at": 5.0,
+   "joint": "a2_forearm",
+   "to": 11,
+   "speed": 159
+  },
+  {
+   "at": 5.0,
+   "joint": "a2_upper_arm",
+   "to": 31,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 5.0,
+   "joint": "a4_forearm",
+   "to": 11,
+   "speed": 159
+  },
+  {
+   "at": 5.0,
+   "joint": "a4_upper_arm",
+   "to": 31,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 5.12,
+   "joint": "a2_shoulder_roll",
+   "to": -3,
+   "speed": 146
+  },
+  {
+   "at": 5.12,
+   "joint": "a4_shoulder_roll",
+   "to": -3,
+   "speed": 146
+  },
+  {
+   "at": 5.33,
+   "joint": "a2_elbow",
+   "to": 64,
+   "speed": 146
+  },
+  {
+   "at": 5.33,
+   "joint": "a4_elbow",
+   "to": 64,
+   "speed": 146
+  },
+  {
+   "at": 5.57,
+   "joint": "a2_upper_arm",
+   "to": 5,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 5.57,
+   "joint": "a2_shoulder_roll",
+   "to": 29,
+   "speed": 103
+  },
+  {
+   "at": 5.57,
+   "joint": "a4_upper_arm",
+   "to": 5,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 5.57,
+   "joint": "a4_shoulder_roll",
+   "to": 29,
+   "speed": 103
+  },
+  {
+   "at": 5.69,
+   "joint": "a2_forearm",
+   "to": -43,
+   "speed": 184
+  },
+  {
+   "at": 5.69,
+   "joint": "a4_forearm",
+   "to": -43,
+   "speed": 184
+  },
+  {
+   "at": 5.8,
+   "joint": "a2_elbow",
+   "to": 22,
+   "speed": 135
+  },
+  {
+   "at": 5.8,
+   "joint": "a4_elbow",
+   "to": 22,
+   "speed": 135
+  },
+  {
+   "at": 6.0,
+   "joint": "a2_upper_arm",
+   "to": 44,
+   "speed": 142.0,
+   "accel": 1300
+  },
+  {
+   "at": 6.0,
+   "joint": "a4_upper_arm",
+   "to": 44,
+   "speed": 142.0,
+   "accel": 1300
+  },
+  {
+   "at": 6.29,
+   "joint": "a2_forearm",
+   "to": 2,
+   "speed": 150
+  },
+  {
+   "at": 6.29,
+   "joint": "a2_shoulder_roll",
+   "to": -11,
+   "speed": 121
+  },
+  {
+   "at": 6.29,
+   "joint": "a4_forearm",
+   "to": 2,
+   "speed": 150
+  },
+  {
+   "at": 6.29,
+   "joint": "a4_shoulder_roll",
+   "to": -11,
+   "speed": 121
+  },
+  {
+   "at": 6.38,
+   "joint": "a2_elbow",
+   "to": 67,
+   "speed": 166
+  },
+  {
+   "at": 6.38,
+   "joint": "a4_elbow",
+   "to": 67,
+   "speed": 166
+  },
+  {
+   "at": 6.61,
+   "joint": "a2_upper_arm",
+   "to": 6,
+   "speed": 140.0,
+   "accel": 1300
+  },
+  {
+   "at": 6.61,
+   "joint": "a4_upper_arm",
+   "to": 6,
+   "speed": 140.0,
+   "accel": 1300
+  },
+  {
+   "at": 6.79,
+   "joint": "a2_forearm",
+   "to": -42,
+   "speed": 195
+  },
+  {
+   "at": 6.79,
+   "joint": "a4_forearm",
+   "to": -42,
+   "speed": 195
+  },
+  {
+   "at": 6.93,
+   "joint": "a2_shoulder_roll",
+   "to": 31,
+   "speed": 114
+  },
+  {
+   "at": 6.93,
+   "joint": "a2_elbow",
+   "to": 26,
+   "speed": 130
+  },
+  {
+   "at": 6.93,
+   "joint": "a4_shoulder_roll",
+   "to": 31,
+   "speed": 114
+  },
+  {
+   "at": 6.93,
+   "joint": "a4_elbow",
+   "to": 26,
+   "speed": 130
+  },
+  {
+   "at": 7.12,
+   "joint": "a2_upper_arm",
+   "to": 42,
+   "speed": 151.0,
+   "accel": 1300
+  },
+  {
+   "at": 7.12,
+   "joint": "a4_upper_arm",
+   "to": 42,
+   "speed": 151.0,
+   "accel": 1300
+  },
+  {
+   "at": 7.28,
+   "joint": "a2_forearm",
+   "to": 59,
+   "speed": 183
+  },
+  {
+   "at": 7.28,
+   "joint": "a4_forearm",
+   "to": 59,
+   "speed": 183
+  },
+  {
+   "at": 7.51,
+   "joint": "a2_elbow",
+   "to": 64,
+   "speed": 130
+  },
+  {
+   "at": 7.51,
+   "joint": "a2_shoulder_roll",
+   "to": -14,
+   "speed": 146
+  },
+  {
+   "at": 7.51,
+   "joint": "a4_elbow",
+   "to": 64,
+   "speed": 130
+  },
+  {
+   "at": 7.51,
+   "joint": "a4_shoulder_roll",
+   "to": -14,
+   "speed": 146
+  },
+  {
+   "at": 7.74,
+   "joint": "a2_upper_arm",
+   "to": 16,
+   "speed": 149.0,
+   "accel": 1300
+  },
+  {
+   "at": 7.74,
+   "joint": "a4_upper_arm",
+   "to": 16,
+   "speed": 149.0,
+   "accel": 1300
+  },
+  {
+   "at": 8.02,
+   "joint": "a2_elbow",
+   "to": 27,
+   "speed": 147
+  },
+  {
+   "at": 8.02,
+   "joint": "a4_elbow",
+   "to": 27,
+   "speed": 147
+  },
+  {
+   "at": 8.12,
+   "joint": "a2_shoulder_roll",
+   "to": 35,
+   "speed": 142
+  },
+  {
+   "at": 8.12,
+   "joint": "a2_forearm",
+   "to": 16,
+   "speed": 150
+  },
+  {
+   "at": 8.12,
+   "joint": "a4_shoulder_roll",
+   "to": 35,
+   "speed": 142
+  },
+  {
+   "at": 8.12,
+   "joint": "a4_forearm",
+   "to": 16,
+   "speed": 150
+  },
+  {
+   "at": 8.28,
+   "joint": "a2_upper_arm",
+   "to": 44,
+   "speed": 135.0,
+   "accel": 1300
+  },
+  {
+   "at": 8.28,
+   "joint": "a4_upper_arm",
+   "to": 44,
+   "speed": 135.0,
+   "accel": 1300
+  },
+  {
+   "at": 8.52,
+   "joint": "a2_elbow",
+   "to": 64,
+   "speed": 155
+  },
+  {
+   "at": 8.52,
+   "joint": "a4_elbow",
+   "to": 64,
+   "speed": 155
+  },
+  {
+   "at": 8.71,
+   "joint": "a2_shoulder_roll",
+   "to": -8,
+   "speed": 138
+  },
+  {
+   "at": 8.71,
+   "joint": "a2_upper_arm",
+   "to": 18,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 8.71,
+   "joint": "a4_shoulder_roll",
+   "to": -8,
+   "speed": 138
+  },
+  {
+   "at": 8.71,
+   "joint": "a4_upper_arm",
+   "to": 18,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 8.97,
+   "joint": "a2_forearm",
+   "to": -52,
+   "speed": 196
+  },
+  {
+   "at": 8.97,
+   "joint": "a4_forearm",
+   "to": -52,
+   "speed": 196
+  },
+  {
+   "at": 9.09,
+   "joint": "a2_elbow",
+   "to": 17,
+   "speed": 159
+  },
+  {
+   "at": 9.09,
+   "joint": "a4_elbow",
+   "to": 17,
+   "speed": 159
+  },
+  {
+   "at": 9.31,
+   "joint": "a2_shoulder_roll",
+   "to": 25,
+   "speed": 141
+  },
+  {
+   "at": 9.31,
+   "joint": "a2_upper_arm",
+   "to": 45,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 9.31,
+   "joint": "a4_shoulder_roll",
+   "to": 25,
+   "speed": 141
+  },
+  {
+   "at": 9.31,
+   "joint": "a4_upper_arm",
+   "to": 45,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 9.56,
+   "joint": "a2_forearm",
+   "to": 20,
+   "speed": 162
+  },
+  {
+   "at": 9.56,
+   "joint": "a4_forearm",
+   "to": 20,
+   "speed": 162
+  },
+  {
+   "at": 9.82,
+   "joint": "a2_elbow",
+   "to": 50,
+   "speed": 130
+  },
+  {
+   "at": 9.82,
+   "joint": "a2_shoulder_roll",
+   "to": -11,
+   "speed": 111
+  },
+  {
+   "at": 9.82,
+   "joint": "a4_elbow",
+   "to": 50,
+   "speed": 130
+  },
+  {
+   "at": 9.82,
+   "joint": "a4_shoulder_roll",
+   "to": -11,
+   "speed": 111
+  },
+  {
+   "at": 9.88,
+   "joint": "a2_shoulder_pitch",
+   "to": 48.8,
+   "speed": 78.1,
+   "accel": 701
+  },
+  {
+   "at": 9.88,
+   "joint": "a4_shoulder_pitch",
+   "to": 66,
+   "speed": 78
+  },
+  {
+   "at": 10.23,
+   "joint": "a2_forearm",
+   "to": 56,
+   "speed": 188
+  },
+  {
+   "at": 10.23,
+   "joint": "a4_forearm",
+   "to": 56,
+   "speed": 188
+  },
+  {
+   "at": 10.38,
+   "joint": "a2_shoulder_roll",
+   "to": 17,
+   "speed": 100
+  },
+  {
+   "at": 10.38,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 151
+  },
+  {
+   "at": 10.38,
+   "joint": "a4_shoulder_roll",
+   "to": 17,
+   "speed": 100
+  },
+  {
+   "at": 10.38,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 151
+  },
+  {
+   "at": 10.57,
+   "joint": "a2_shoulder_pitch",
+   "to": 9.4,
+   "speed": 81.4,
+   "accel": 612
+  },
+  {
+   "at": 10.57,
+   "joint": "a4_shoulder_pitch",
+   "to": 21,
+   "speed": 93
+  },
+  {
+   "at": 10.67,
+   "joint": "a2_forearm",
+   "to": -33,
+   "speed": 177
+  },
+  {
+   "at": 10.67,
+   "joint": "a4_forearm",
+   "to": -33,
+   "speed": 177
+  },
+  {
+   "at": 10.94,
+   "joint": "a2_upper_arm",
+   "to": -3.5,
+   "speed": 138.0,
+   "accel": 1212
+  },
+  {
+   "at": 10.94,
+   "joint": "a4_upper_arm",
+   "to": -3.5,
+   "speed": 138.0,
+   "accel": 1212
+  },
+  {
+   "at": 11.49,
+   "joint": "a2_elbow",
+   "to": 67,
+   "speed": 130
+  },
+  {
+   "at": 11.49,
+   "joint": "a2_forearm",
+   "to": 49,
+   "speed": 167
+  },
+  {
+   "at": 11.49,
+   "joint": "a4_elbow",
+   "to": 67,
+   "speed": 130
+  },
+  {
+   "at": 11.49,
+   "joint": "a4_forearm",
+   "to": 49,
+   "speed": 167
+  },
+  {
+   "at": 11.66,
+   "joint": "a2_upper_arm",
+   "to": 35,
+   "speed": 100.8,
+   "accel": 1192
+  },
+  {
+   "at": 11.66,
+   "joint": "a2_shoulder_roll",
+   "to": 44,
+   "speed": 100
+  },
+  {
+   "at": 11.66,
+   "joint": "a4_upper_arm",
+   "to": 35,
+   "speed": 100.8,
+   "accel": 1192
+  },
+  {
+   "at": 11.66,
+   "joint": "a4_shoulder_roll",
+   "to": 44,
+   "speed": 100
+  },
+  {
+   "at": 12.11,
+   "joint": "a2_elbow",
+   "to": 35,
+   "speed": 142
+  },
+  {
+   "at": 12.11,
+   "joint": "a2_shoulder_roll",
+   "to": 19,
+   "speed": 100
+  },
+  {
+   "at": 12.11,
+   "joint": "a4_elbow",
+   "to": 35,
+   "speed": 142
+  },
+  {
+   "at": 12.11,
+   "joint": "a4_shoulder_roll",
+   "to": 19,
+   "speed": 100
+  },
+  {
+   "at": 12.28,
+   "joint": "a2_forearm",
+   "to": -36,
+   "speed": 163
+  },
+  {
+   "at": 12.28,
+   "joint": "a2_upper_arm",
+   "to": -19.5,
+   "speed": 109.7,
+   "accel": 957
+  },
+  {
+   "at": 12.28,
+   "joint": "a4_forearm",
+   "to": -36,
+   "speed": 163
+  },
+  {
+   "at": 12.28,
+   "joint": "a4_upper_arm",
+   "to": -19.5,
+   "speed": 109.7,
+   "accel": 957
+  },
+  {
+   "at": 12.54,
+   "joint": "a2_shoulder_roll",
+   "to": 45,
+   "speed": 102
+  },
+  {
+   "at": 12.54,
+   "joint": "a4_shoulder_roll",
+   "to": 45,
+   "speed": 102
+  },
+  {
+   "at": 12.77,
+   "joint": "a2_elbow",
+   "to": 74,
+   "speed": 154
+  },
+  {
+   "at": 12.77,
+   "joint": "a4_elbow",
+   "to": 74,
+   "speed": 154
+  },
+  {
+   "at": 12.99,
+   "joint": "a2_shoulder_roll",
+   "to": 20,
+   "speed": 122
+  },
+  {
+   "at": 12.99,
+   "joint": "a4_shoulder_roll",
+   "to": 20,
+   "speed": 122
+  },
+  {
+   "at": 13.22,
+   "joint": "a2_upper_arm",
+   "to": -6.5,
+   "speed": 55.0,
+   "accel": 650
+  },
+  {
+   "at": 13.22,
+   "joint": "a2_forearm",
+   "to": 51,
+   "speed": 201
+  },
+  {
+   "at": 13.22,
+   "joint": "a4_upper_arm",
+   "to": -6.5,
+   "speed": 55.0,
+   "accel": 650
+  },
+  {
+   "at": 13.22,
+   "joint": "a4_forearm",
+   "to": 51,
+   "speed": 201
+  },
+  {
+   "at": 13.49,
+   "joint": "a2_shoulder_roll",
+   "to": 45,
+   "speed": 100
+  },
+  {
+   "at": 13.49,
+   "joint": "a2_elbow",
+   "to": 19,
+   "speed": 168
+  },
+  {
+   "at": 13.49,
+   "joint": "a4_shoulder_roll",
+   "to": 45,
+   "speed": 100
+  },
+  {
+   "at": 13.49,
+   "joint": "a4_elbow",
+   "to": 19,
+   "speed": 168
+  },
+  {
+   "at": 13.67,
+   "joint": "a2_upper_arm",
+   "to": -20.0,
+   "speed": 66.0,
+   "accel": 650
+  },
+  {
+   "at": 13.67,
+   "joint": "a4_upper_arm",
+   "to": -20.0,
+   "speed": 66.0,
+   "accel": 650
+  },
+  {
+   "at": 13.96,
+   "joint": "a2_shoulder_roll",
+   "to": 11,
+   "speed": 100
+  },
+  {
+   "at": 13.96,
+   "joint": "a2_forearm",
+   "to": -3,
+   "speed": 162
+  },
+  {
+   "at": 13.96,
+   "joint": "a4_shoulder_roll",
+   "to": 11,
+   "speed": 100
+  },
+  {
+   "at": 13.96,
+   "joint": "a4_forearm",
+   "to": -3,
+   "speed": 162
+  },
+  {
+   "at": 14.16,
+   "joint": "a2_upper_arm",
+   "to": 7,
+   "speed": 86.2,
+   "accel": 747
+  },
+  {
+   "at": 14.16,
+   "joint": "a2_elbow",
+   "to": 63,
+   "speed": 130
+  },
+  {
+   "at": 14.16,
+   "joint": "a4_upper_arm",
+   "to": 7,
+   "speed": 86.2,
+   "accel": 747
+  },
+  {
+   "at": 14.16,
+   "joint": "a4_elbow",
+   "to": 63,
+   "speed": 130
+  },
+  {
+   "at": 14.49,
+   "joint": "a2_shoulder_roll",
+   "to": 43,
+   "speed": 125
+  },
+  {
+   "at": 14.49,
+   "joint": "a4_shoulder_roll",
+   "to": 43,
+   "speed": 125
+  },
+  {
+   "at": 14.69,
+   "joint": "a2_forearm",
+   "to": 27,
+   "speed": 169
+  },
+  {
+   "at": 14.69,
+   "joint": "a4_forearm",
+   "to": 27,
+   "speed": 169
+  },
+  {
+   "at": 14.89,
+   "joint": "a2_upper_arm",
+   "to": 41,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 14.89,
+   "joint": "a2_elbow",
+   "to": 20,
+   "speed": 156
+  },
+  {
+   "at": 14.89,
+   "joint": "a4_upper_arm",
+   "to": 41,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 14.89,
+   "joint": "a4_elbow",
+   "to": 20,
+   "speed": 156
+  },
+  {
+   "at": 14.97,
+   "joint": "a2_shoulder_roll",
+   "to": -2,
+   "speed": 102
+  },
+  {
+   "at": 14.97,
+   "joint": "a4_shoulder_roll",
+   "to": -2,
+   "speed": 102
+  },
+  {
+   "at": 15.1,
+   "joint": "a2_forearm",
+   "to": -9,
+   "speed": 166
+  },
+  {
+   "at": 15.1,
+   "joint": "a4_forearm",
+   "to": -9,
+   "speed": 166
+  },
+  {
+   "at": 15.39,
+   "joint": "a2_upper_arm",
+   "to": -0.5,
+   "speed": 122.5,
+   "accel": 1285
+  },
+  {
+   "at": 15.39,
+   "joint": "a4_upper_arm",
+   "to": -0.5,
+   "speed": 122.5,
+   "accel": 1285
+  },
+  {
+   "at": 15.45,
+   "joint": "a2_elbow",
+   "to": 64,
+   "speed": 147
+  },
+  {
+   "at": 15.45,
+   "joint": "a4_elbow",
+   "to": 64,
+   "speed": 147
+  },
+  {
+   "at": 15.59,
+   "joint": "a2_shoulder_roll",
+   "to": 30,
+   "speed": 116
+  },
+  {
+   "at": 15.59,
+   "joint": "a2_forearm",
+   "to": 35,
+   "speed": 203
+  },
+  {
+   "at": 15.59,
+   "joint": "a4_shoulder_roll",
+   "to": 30,
+   "speed": 116
+  },
+  {
+   "at": 15.59,
+   "joint": "a4_forearm",
+   "to": 35,
+   "speed": 203
+  },
+  {
+   "at": 15.94,
+   "joint": "a2_upper_arm",
+   "to": 27,
+   "speed": 122.8,
+   "accel": 1277
+  },
+  {
+   "at": 15.94,
+   "joint": "a4_upper_arm",
+   "to": 27,
+   "speed": 122.8,
+   "accel": 1277
+  },
+  {
+   "at": 16.08,
+   "joint": "a2_shoulder_pitch",
+   "to": 34.8,
+   "speed": 65.4,
+   "accel": 539
+  },
+  {
+   "at": 16.08,
+   "joint": "a2_forearm",
+   "to": -35,
+   "speed": 165
+  },
+  {
+   "at": 16.08,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 16.08,
+   "joint": "a4_shoulder_pitch",
+   "to": 54,
+   "speed": 85
+  },
+  {
+   "at": 16.08,
+   "joint": "a4_forearm",
+   "to": -35,
+   "speed": 165
+  },
+  {
+   "at": 16.08,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 16.37,
+   "joint": "a2_shoulder_roll",
+   "to": 1,
+   "speed": 114
+  },
+  {
+   "at": 16.37,
+   "joint": "a4_shoulder_roll",
+   "to": 1,
+   "speed": 114
+  },
+  {
+   "at": 16.68,
+   "joint": "a2_upper_arm",
+   "to": -0.5,
+   "speed": 108.0,
+   "accel": 1277
+  },
+  {
+   "at": 16.68,
+   "joint": "a2_elbow",
+   "to": 47,
+   "speed": 134
+  },
+  {
+   "at": 16.68,
+   "joint": "a4_upper_arm",
+   "to": -0.5,
+   "speed": 108.0,
+   "accel": 1277
+  },
+  {
+   "at": 16.68,
+   "joint": "a4_elbow",
+   "to": 47,
+   "speed": 134
+  },
+  {
+   "at": 16.76,
+   "joint": "a2_forearm",
+   "to": 32,
+   "speed": 150
+  },
+  {
+   "at": 16.76,
+   "joint": "a2_shoulder_pitch",
+   "to": 9.4,
+   "speed": 59.2,
+   "accel": 539
+  },
+  {
+   "at": 16.76,
+   "joint": "a4_forearm",
+   "to": 32,
+   "speed": 150
+  },
+  {
+   "at": 16.76,
+   "joint": "a4_shoulder_pitch",
+   "to": 21,
+   "speed": 77
+  },
+  {
+   "at": 17.12,
+   "joint": "a2_shoulder_roll",
+   "to": 28,
+   "speed": 132
+  },
+  {
+   "at": 17.12,
+   "joint": "a2_upper_arm",
+   "to": 24,
+   "speed": 107.8,
+   "accel": 1274
+  },
+  {
+   "at": 17.12,
+   "joint": "a4_shoulder_roll",
+   "to": 28,
+   "speed": 132
+  },
+  {
+   "at": 17.12,
+   "joint": "a4_upper_arm",
+   "to": 24,
+   "speed": 107.8,
+   "accel": 1274
+  },
+  {
+   "at": 17.41,
+   "joint": "a2_shoulder_pitch",
+   "to": 34.8,
+   "speed": 57.7,
+   "accel": 539
+  },
+  {
+   "at": 17.41,
+   "joint": "a2_forearm",
+   "to": -37,
+   "speed": 150
+  },
+  {
+   "at": 17.41,
+   "joint": "a4_shoulder_pitch",
+   "to": 54,
+   "speed": 75
+  },
+  {
+   "at": 17.41,
+   "joint": "a4_forearm",
+   "to": -37,
+   "speed": 150
+  },
+  {
+   "at": 17.66,
+   "joint": "a2_shoulder_roll",
+   "to": -11,
+   "speed": 124
+  },
+  {
+   "at": 17.66,
+   "joint": "a2_upper_arm",
+   "to": -2.5,
+   "speed": 100.5,
+   "accel": 1188
+  },
+  {
+   "at": 17.66,
+   "joint": "a4_shoulder_roll",
+   "to": -11,
+   "speed": 124
+  },
+  {
+   "at": 17.66,
+   "joint": "a4_upper_arm",
+   "to": -2.5,
+   "speed": 100.5,
+   "accel": 1188
+  },
+  {
+   "at": 18.08,
+   "joint": "a2_shoulder_pitch",
+   "to": 9.4,
+   "speed": 57.7,
+   "accel": 539
+  },
+  {
+   "at": 18.08,
+   "joint": "a2_forearm",
+   "to": 43,
+   "speed": 192
+  },
+  {
+   "at": 18.08,
+   "joint": "a4_shoulder_pitch",
+   "to": 21,
+   "speed": 75
+  },
+  {
+   "at": 18.08,
+   "joint": "a4_forearm",
+   "to": 43,
+   "speed": 192
+  },
+  {
+   "at": 18.35,
+   "joint": "a2_shoulder_roll",
+   "to": 25,
+   "speed": 100
+  },
+  {
+   "at": 18.35,
+   "joint": "a2_upper_arm",
+   "to": 45,
+   "speed": 127.3,
+   "accel": 1235
+  },
+  {
+   "at": 18.35,
+   "joint": "a4_shoulder_roll",
+   "to": 25,
+   "speed": 100
+  },
+  {
+   "at": 18.35,
+   "joint": "a4_upper_arm",
+   "to": 45,
+   "speed": 127.3,
+   "accel": 1235
+  },
+  {
+   "at": 18.76,
+   "joint": "a2_forearm",
+   "to": -26,
+   "speed": 177
+  },
+  {
+   "at": 18.76,
+   "joint": "a2_shoulder_pitch",
+   "to": 29.0,
+   "speed": 52.4,
+   "accel": 489
+  },
+  {
+   "at": 18.76,
+   "joint": "a4_forearm",
+   "to": -26,
+   "speed": 177
+  },
+  {
+   "at": 18.76,
+   "joint": "a4_shoulder_pitch",
+   "to": 49,
+   "speed": 75
+  },
+  {
+   "at": 18.9,
+   "joint": "a2_shoulder_roll",
+   "to": -8,
+   "speed": 125
+  },
+  {
+   "at": 18.9,
+   "joint": "a4_shoulder_roll",
+   "to": -8,
+   "speed": 125
+  },
+  {
+   "at": 19.0,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 19.0,
+   "joint": "a2_upper_arm",
+   "to": 12,
+   "speed": 125.0,
+   "accel": 1300
+  },
+  {
+   "at": 19.0,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 19.0,
+   "joint": "a4_upper_arm",
+   "to": 12,
+   "speed": 125.0,
+   "accel": 1300
+  },
+  {
+   "at": 19.39,
+   "joint": "a2_shoulder_pitch",
+   "to": 10.0,
+   "speed": 58.2,
+   "accel": 491
+  },
+  {
+   "at": 19.39,
+   "joint": "a2_shoulder_roll",
+   "to": 20,
+   "speed": 100
+  },
+  {
+   "at": 19.39,
+   "joint": "a2_forearm",
+   "to": 35,
+   "speed": 182
+  },
+  {
+   "at": 19.39,
+   "joint": "a4_shoulder_pitch",
+   "to": 22,
+   "speed": 83
+  },
+  {
+   "at": 19.39,
+   "joint": "a4_shoulder_roll",
+   "to": 20,
+   "speed": 100
+  },
+  {
+   "at": 19.39,
+   "joint": "a4_forearm",
+   "to": 35,
+   "speed": 182
+  },
+  {
+   "at": 19.68,
+   "joint": "a2_elbow",
+   "to": 47,
+   "speed": 142
+  },
+  {
+   "at": 19.68,
+   "joint": "a2_upper_arm",
+   "to": 40,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 19.68,
+   "joint": "a4_elbow",
+   "to": 47,
+   "speed": 142
+  },
+  {
+   "at": 19.68,
+   "joint": "a4_upper_arm",
+   "to": 40,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 19.97,
+   "joint": "a2_shoulder_roll",
+   "to": -7,
+   "speed": 100
+  },
+  {
+   "at": 19.97,
+   "joint": "a2_forearm",
+   "to": -48,
+   "speed": 166
+  },
+  {
+   "at": 19.97,
+   "joint": "a2_shoulder_pitch",
+   "to": 36.0,
+   "speed": 58.9,
+   "accel": 550
+  },
+  {
+   "at": 19.97,
+   "joint": "a4_shoulder_roll",
+   "to": -7,
+   "speed": 100
+  },
+  {
+   "at": 19.97,
+   "joint": "a4_forearm",
+   "to": -48,
+   "speed": 166
+  },
+  {
+   "at": 19.97,
+   "joint": "a4_shoulder_pitch",
+   "to": 55,
+   "speed": 75
+  },
+  {
+   "at": 20.14,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 136
+  },
+  {
+   "at": 20.14,
+   "joint": "a2_upper_arm",
+   "to": 12,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 20.14,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 136
+  },
+  {
+   "at": 20.14,
+   "joint": "a4_upper_arm",
+   "to": 12,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 20.58,
+   "joint": "a2_upper_arm",
+   "to": 40,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 20.58,
+   "joint": "a2_shoulder_roll",
+   "to": 30,
+   "speed": 125
+  },
+  {
+   "at": 20.58,
+   "joint": "a4_upper_arm",
+   "to": 40,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 20.58,
+   "joint": "a4_shoulder_roll",
+   "to": 30,
+   "speed": 125
+  },
+  {
+   "at": 20.86,
+   "joint": "a2_forearm",
+   "to": 34,
+   "speed": 152
+  },
+  {
+   "at": 20.86,
+   "joint": "a2_shoulder_pitch",
+   "to": 13.1,
+   "speed": 61.1,
+   "accel": 571
+  },
+  {
+   "at": 20.86,
+   "joint": "a2_elbow",
+   "to": 47,
+   "speed": 130
+  },
+  {
+   "at": 20.86,
+   "joint": "a4_forearm",
+   "to": 34,
+   "speed": 152
+  },
+  {
+   "at": 20.86,
+   "joint": "a4_shoulder_pitch",
+   "to": 27,
+   "speed": 75
+  },
+  {
+   "at": 20.86,
+   "joint": "a4_elbow",
+   "to": 47,
+   "speed": 130
+  },
+  {
+   "at": 21.14,
+   "joint": "a2_shoulder_roll",
+   "to": 4,
+   "speed": 125
+  },
+  {
+   "at": 21.14,
+   "joint": "a2_upper_arm",
+   "to": 12,
+   "speed": 125.0,
+   "accel": 1300
+  },
+  {
+   "at": 21.14,
+   "joint": "a4_shoulder_roll",
+   "to": 4,
+   "speed": 125
+  },
+  {
+   "at": 21.14,
+   "joint": "a4_upper_arm",
+   "to": 12,
+   "speed": 125.0,
+   "accel": 1300
+  },
+  {
+   "at": 21.47,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 21.47,
+   "joint": "a2_shoulder_pitch",
+   "to": 37.1,
+   "speed": 73.6,
+   "accel": 579
+  },
+  {
+   "at": 21.47,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 21.47,
+   "joint": "a4_shoulder_pitch",
+   "to": 56,
+   "speed": 89
+  },
+  {
+   "at": 21.6,
+   "joint": "a2_upper_arm",
+   "to": 39,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 21.6,
+   "joint": "a2_forearm",
+   "to": -58,
+   "speed": 173
+  },
+  {
+   "at": 21.6,
+   "joint": "a4_upper_arm",
+   "to": 39,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 21.6,
+   "joint": "a4_forearm",
+   "to": -58,
+   "speed": 173
+  },
+  {
+   "at": 21.93,
+   "joint": "a2_shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 21.93,
+   "joint": "a2_elbow",
+   "to": 48,
+   "speed": 146
+  },
+  {
+   "at": 21.93,
+   "joint": "a4_shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 21.93,
+   "joint": "a4_elbow",
+   "to": 48,
+   "speed": 146
+  },
+  {
+   "at": 22.07,
+   "joint": "a2_shoulder_pitch",
+   "to": 12.5,
+   "speed": 68.1,
+   "accel": 574
+  },
+  {
+   "at": 22.07,
+   "joint": "a2_upper_arm",
+   "to": 3,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 22.07,
+   "joint": "a4_shoulder_pitch",
+   "to": 26,
+   "speed": 83
+  },
+  {
+   "at": 22.07,
+   "joint": "a4_upper_arm",
+   "to": 3,
+   "speed": 110.0,
+   "accel": 1300
+  },
+  {
+   "at": 22.38,
+   "joint": "a2_shoulder_roll",
+   "to": 5,
+   "speed": 100
+  },
+  {
+   "at": 22.38,
+   "joint": "a2_forearm",
+   "to": -10,
+   "speed": 160
+  },
+  {
+   "at": 22.38,
+   "joint": "a4_shoulder_roll",
+   "to": 5,
+   "speed": 100
+  },
+  {
+   "at": 22.38,
+   "joint": "a4_forearm",
+   "to": -10,
+   "speed": 160
+  },
+  {
+   "at": 22.58,
+   "joint": "a2_upper_arm",
+   "to": 44,
+   "speed": 151.0,
+   "accel": 1300
+  },
+  {
+   "at": 22.58,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 22.58,
+   "joint": "a4_upper_arm",
+   "to": 44,
+   "speed": 151.0,
+   "accel": 1300
+  },
+  {
+   "at": 22.58,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 130
+  },
+  {
+   "at": 22.82,
+   "joint": "a2_shoulder_pitch",
+   "to": 31.3,
+   "speed": 63.1,
+   "accel": 526
+  },
+  {
+   "at": 22.82,
+   "joint": "a4_shoulder_pitch",
+   "to": 51,
+   "speed": 84
+  },
+  {
+   "at": 23.02,
+   "joint": "a2_shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 23.02,
+   "joint": "a2_forearm",
+   "to": 60,
+   "speed": 188
+  },
+  {
+   "at": 23.02,
+   "joint": "a4_shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 23.02,
+   "joint": "a4_forearm",
+   "to": 60,
+   "speed": 188
+  },
+  {
+   "at": 23.23,
+   "joint": "a2_elbow",
+   "to": 50,
+   "speed": 130
+  },
+  {
+   "at": 23.23,
+   "joint": "a2_upper_arm",
+   "to": -0.5,
+   "speed": 141.4,
+   "accel": 1286
+  },
+  {
+   "at": 23.23,
+   "joint": "a4_elbow",
+   "to": 50,
+   "speed": 130
+  },
+  {
+   "at": 23.23,
+   "joint": "a4_upper_arm",
+   "to": -0.5,
+   "speed": 141.4,
+   "accel": 1286
+  },
+  {
+   "at": 23.46,
+   "joint": "a2_shoulder_roll",
+   "to": 4,
+   "speed": 100
+  },
+  {
+   "at": 23.46,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 64.2,
+   "accel": 523
+  },
+  {
+   "at": 23.46,
+   "joint": "a4_shoulder_roll",
+   "to": 4,
+   "speed": 100
+  },
+  {
+   "at": 23.46,
+   "joint": "a4_shoulder_pitch",
+   "to": 25,
+   "speed": 86
+  },
+  {
+   "at": 23.72,
+   "joint": "a2_elbow",
+   "to": 15,
+   "speed": 151
+  },
+  {
+   "at": 23.72,
+   "joint": "a2_forearm",
+   "to": 26,
+   "speed": 150
+  },
+  {
+   "at": 23.72,
+   "joint": "a4_elbow",
+   "to": 15,
+   "speed": 151
+  },
+  {
+   "at": 23.72,
+   "joint": "a4_forearm",
+   "to": 26,
+   "speed": 150
+  },
+  {
+   "at": 23.91,
+   "joint": "a2_shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 23.91,
+   "joint": "a2_upper_arm",
+   "to": 36,
+   "speed": 138.1,
+   "accel": 1282
+  },
+  {
+   "at": 23.91,
+   "joint": "a4_shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 23.91,
+   "joint": "a4_upper_arm",
+   "to": 36,
+   "speed": 138.1,
+   "accel": 1282
+  },
+  {
+   "at": 24.18,
+   "joint": "a2_shoulder_pitch",
+   "to": 31.3,
+   "speed": 69.4,
+   "accel": 523
+  },
+  {
+   "at": 24.18,
+   "joint": "a2_forearm",
+   "to": -16,
+   "speed": 150
+  },
+  {
+   "at": 24.18,
+   "joint": "a4_shoulder_pitch",
+   "to": 51,
+   "speed": 93
+  },
+  {
+   "at": 24.18,
+   "joint": "a4_forearm",
+   "to": -16,
+   "speed": 150
+  },
+  {
+   "at": 24.35,
+   "joint": "a2_elbow",
+   "to": 70,
+   "speed": 151
+  },
+  {
+   "at": 24.35,
+   "joint": "a4_elbow",
+   "to": 70,
+   "speed": 151
+  },
+  {
+   "at": 24.44,
+   "joint": "a2_shoulder_roll",
+   "to": 2,
+   "speed": 101
+  },
+  {
+   "at": 24.44,
+   "joint": "a4_shoulder_roll",
+   "to": 2,
+   "speed": 101
+  },
+  {
+   "at": 24.68,
+   "joint": "a2_forearm",
+   "to": 23,
+   "speed": 177
+  },
+  {
+   "at": 24.68,
+   "joint": "a4_forearm",
+   "to": 23,
+   "speed": 177
+  },
+  {
+   "at": 24.78,
+   "joint": "a2_shoulder_pitch",
+   "to": 12.5,
+   "speed": 56.4,
+   "accel": 526
+  },
+  {
+   "at": 24.78,
+   "joint": "a4_shoulder_pitch",
+   "to": 26,
+   "speed": 75
+  },
+  {
+   "at": 24.91,
+   "joint": "a2_shoulder_roll",
+   "to": 28,
+   "speed": 125
+  },
+  {
+   "at": 24.91,
+   "joint": "a4_shoulder_roll",
+   "to": 28,
+   "speed": 125
+  },
+  {
+   "at": 24.96,
+   "joint": "a2_elbow",
+   "to": 19,
+   "speed": 161
+  },
+  {
+   "at": 24.96,
+   "joint": "a4_elbow",
+   "to": 19,
+   "speed": 161
+  },
+  {
+   "at": 25.63,
+   "joint": "a2_elbow",
+   "to": 10,
+   "speed": 150,
+   "accel": 1010.0,
+   "note": "回零"
+  },
+  {
+   "at": 25.63,
+   "joint": "a2_forearm",
+   "to": 0,
+   "speed": 180,
+   "accel": 1180.0
+  },
+  {
+   "at": 25.63,
+   "joint": "a4_elbow",
+   "to": 10,
+   "speed": 150,
+   "accel": 1010.0,
+   "note": "回零"
+  },
+  {
+   "at": 25.63,
+   "joint": "a4_forearm",
+   "to": 0,
+   "speed": 180,
+   "accel": 1180.0
+  },
+  {
+   "at": 26.07,
+   "joint": "a2_shoulder_roll",
+   "to": 0,
+   "speed": 125,
+   "accel": 830.0
+  },
+  {
+   "at": 26.07,
+   "joint": "a2_upper_arm",
+   "to": 0,
+   "speed": 135.0,
+   "accel": 930
+  },
+  {
+   "at": 26.07,
+   "joint": "a4_shoulder_roll",
+   "to": 0,
+   "speed": 125,
+   "accel": 830.0
+  },
+  {
+   "at": 26.07,
+   "joint": "a4_upper_arm",
+   "to": 0,
+   "speed": 135.0,
+   "accel": 930
+  },
+  {
+   "at": 26.68,
+   "joint": "a2_shoulder_pitch",
+   "to": 2.6,
+   "speed": 52.8,
+   "accel": 348
+  },
+  {
+   "at": 26.68,
+   "joint": "a4_shoulder_pitch",
+   "to": 10,
+   "speed": 85,
+   "accel": 560.0
+  }
+ ]
+}

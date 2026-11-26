@@ -1,0 +1,465 @@
+{
+ "title": "随机编排 1",
+ "说明": "show_random.py 生成；用 show_preview.py 预览，arm_test.py show 运行。",
+ "accel": {
+  "shoulder_roll": 425,
+  "shoulder_pitch": 250,
+  "elbow": 350,
+  "upper_arm": 500,
+  "forearm": 500
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "elbow",
+   "to": 45,
+   "speed": 90,
+   "note": "开始"
+  },
+  {
+   "at": 0.3,
+   "joint": "shoulder_roll",
+   "to": -27,
+   "speed": 98
+  },
+  {
+   "at": 0.5,
+   "joint": "upper_arm",
+   "to": 25,
+   "speed": 90
+  },
+  {
+   "at": 0.82,
+   "joint": "shoulder_pitch",
+   "to": -24,
+   "speed": 77
+  },
+  {
+   "at": 1.17,
+   "joint": "upper_arm",
+   "to": -35,
+   "speed": 92
+  },
+  {
+   "at": 1.52,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 93
+  },
+  {
+   "at": 1.9,
+   "joint": "forearm",
+   "to": 28,
+   "speed": 92
+  },
+  {
+   "at": 2.22,
+   "joint": "upper_arm",
+   "to": 26,
+   "speed": 77
+  },
+  {
+   "at": 2.71,
+   "joint": "shoulder_pitch",
+   "to": 17,
+   "speed": 70
+  },
+  {
+   "at": 3.02,
+   "joint": "forearm",
+   "to": -24,
+   "speed": 88
+  },
+  {
+   "at": 3.47,
+   "joint": "shoulder_roll",
+   "to": 31,
+   "speed": 102
+  },
+  {
+   "at": 3.79,
+   "joint": "upper_arm",
+   "to": -30,
+   "speed": 79
+  },
+  {
+   "at": 4.26,
+   "joint": "forearm",
+   "to": 15,
+   "speed": 70
+  },
+  {
+   "at": 4.48,
+   "joint": "shoulder_pitch",
+   "to": -25,
+   "speed": 71
+  },
+  {
+   "at": 4.88,
+   "joint": "upper_arm",
+   "to": -6,
+   "speed": 82
+  },
+  {
+   "at": 5.26,
+   "joint": "forearm",
+   "to": 35,
+   "speed": 98
+  },
+  {
+   "at": 5.84,
+   "joint": "shoulder_roll",
+   "to": -19,
+   "speed": 106
+  },
+  {
+   "at": 6.34,
+   "joint": "shoulder_pitch",
+   "to": 5,
+   "speed": 76
+  },
+  {
+   "at": 6.74,
+   "joint": "elbow",
+   "to": 25,
+   "speed": 90
+  },
+  {
+   "at": 7.1,
+   "joint": "shoulder_roll",
+   "to": 35,
+   "speed": 108
+  },
+  {
+   "at": 7.33,
+   "joint": "shoulder_pitch",
+   "to": -23,
+   "speed": 67
+  },
+  {
+   "at": 7.52,
+   "joint": "upper_arm",
+   "to": -34,
+   "speed": 94
+  },
+  {
+   "at": 8.01,
+   "joint": "elbow",
+   "to": 64,
+   "speed": 85
+  },
+  {
+   "at": 8.31,
+   "joint": "shoulder_roll",
+   "to": -15,
+   "speed": 98
+  },
+  {
+   "at": 8.7,
+   "joint": "shoulder_pitch",
+   "to": 16,
+   "speed": 74
+  },
+  {
+   "at": 9.06,
+   "joint": "elbow",
+   "to": 32,
+   "speed": 80
+  },
+  {
+   "at": 9.35,
+   "joint": "shoulder_roll",
+   "to": 30,
+   "speed": 96
+  },
+  {
+   "at": 9.93,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 93
+  },
+  {
+   "at": 10.33,
+   "joint": "shoulder_roll",
+   "to": -7,
+   "speed": 106
+  },
+  {
+   "at": 10.77,
+   "joint": "shoulder_pitch",
+   "to": -5,
+   "speed": 85
+  },
+  {
+   "at": 11.11,
+   "joint": "upper_arm",
+   "to": -8,
+   "speed": 98
+  },
+  {
+   "at": 11.28,
+   "joint": "shoulder_roll",
+   "to": 18,
+   "speed": 108
+  },
+  {
+   "at": 11.54,
+   "joint": "elbow",
+   "to": 27,
+   "speed": 86
+  },
+  {
+   "at": 12.13,
+   "joint": "shoulder_pitch",
+   "to": 24,
+   "speed": 84
+  },
+  {
+   "at": 12.51,
+   "joint": "shoulder_roll",
+   "to": -23,
+   "speed": 96
+  },
+  {
+   "at": 12.91,
+   "joint": "forearm",
+   "to": -11,
+   "speed": 91
+  },
+  {
+   "at": 13.11,
+   "joint": "elbow",
+   "to": 57,
+   "speed": 95
+  },
+  {
+   "at": 13.27,
+   "joint": "upper_arm",
+   "to": 16,
+   "speed": 98
+  },
+  {
+   "at": 13.55,
+   "joint": "shoulder_roll",
+   "to": 6,
+   "speed": 108
+  },
+  {
+   "at": 14.05,
+   "joint": "elbow",
+   "to": 31,
+   "speed": 92
+  },
+  {
+   "at": 14.62,
+   "joint": "shoulder_pitch",
+   "to": -10,
+   "speed": 67
+  },
+  {
+   "at": 15.09,
+   "joint": "shoulder_roll",
+   "to": -14,
+   "speed": 95
+  },
+  {
+   "at": 15.65,
+   "joint": "elbow",
+   "to": 63,
+   "speed": 88
+  },
+  {
+   "at": 15.97,
+   "joint": "shoulder_pitch",
+   "to": 13,
+   "speed": 80
+  },
+  {
+   "at": 16.18,
+   "joint": "upper_arm",
+   "to": -22,
+   "speed": 80
+  },
+  {
+   "at": 16.35,
+   "joint": "shoulder_roll",
+   "to": 8,
+   "speed": 93
+  },
+  {
+   "at": 16.77,
+   "joint": "forearm",
+   "to": 13,
+   "speed": 64
+  },
+  {
+   "at": 17.18,
+   "joint": "shoulder_roll",
+   "to": -25,
+   "speed": 98
+  },
+  {
+   "at": 17.5,
+   "joint": "elbow",
+   "to": 32,
+   "speed": 94
+  },
+  {
+   "at": 18.05,
+   "joint": "shoulder_roll",
+   "to": 2,
+   "speed": 90
+  },
+  {
+   "at": 18.48,
+   "joint": "shoulder_pitch",
+   "to": -18,
+   "speed": 66
+  },
+  {
+   "at": 18.71,
+   "joint": "upper_arm",
+   "to": 18,
+   "speed": 75
+  },
+  {
+   "at": 18.91,
+   "joint": "shoulder_roll",
+   "to": -22,
+   "speed": 103
+  },
+  {
+   "at": 19.47,
+   "joint": "shoulder_pitch",
+   "to": 9,
+   "speed": 74
+  },
+  {
+   "at": 19.87,
+   "joint": "upper_arm",
+   "to": -23,
+   "speed": 76
+  },
+  {
+   "at": 20.31,
+   "joint": "shoulder_roll",
+   "to": 2,
+   "speed": 109
+  },
+  {
+   "at": 20.61,
+   "joint": "shoulder_pitch",
+   "to": -21,
+   "speed": 67
+  },
+  {
+   "at": 21.17,
+   "joint": "forearm",
+   "to": -21,
+   "speed": 76
+  },
+  {
+   "at": 21.41,
+   "joint": "elbow",
+   "to": 59,
+   "speed": 95
+  },
+  {
+   "at": 21.86,
+   "joint": "shoulder_roll",
+   "to": 34,
+   "speed": 96
+  },
+  {
+   "at": 22.15,
+   "joint": "shoulder_pitch",
+   "to": 23,
+   "speed": 79
+  },
+  {
+   "at": 22.34,
+   "joint": "upper_arm",
+   "to": 8,
+   "speed": 100
+  },
+  {
+   "at": 22.59,
+   "joint": "forearm",
+   "to": 6,
+   "speed": 71
+  },
+  {
+   "at": 22.89,
+   "joint": "elbow",
+   "to": 31,
+   "speed": 82
+  },
+  {
+   "at": 23.15,
+   "joint": "shoulder_roll",
+   "to": -4,
+   "speed": 102
+  },
+  {
+   "at": 23.33,
+   "joint": "upper_arm",
+   "to": -26,
+   "speed": 93
+  },
+  {
+   "at": 23.51,
+   "joint": "shoulder_pitch",
+   "to": -7,
+   "speed": 76
+  },
+  {
+   "at": 23.88,
+   "joint": "forearm",
+   "to": -16,
+   "speed": 66
+  },
+  {
+   "at": 24.26,
+   "joint": "upper_arm",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 24.71,
+   "joint": "shoulder_roll",
+   "to": 30,
+   "speed": 109
+  },
+  {
+   "at": 24.99,
+   "joint": "forearm",
+   "to": 34,
+   "speed": 62
+  },
+  {
+   "at": 26.35,
+   "joint": "shoulder_roll",
+   "to": 0,
+   "speed": 110,
+   "note": "回零"
+  },
+  {
+   "at": 26.6,
+   "joint": "upper_arm",
+   "to": 0,
+   "speed": 100
+  },
+  {
+   "at": 26.85,
+   "joint": "forearm",
+   "to": 0,
+   "speed": 100
+  },
+  {
+   "at": 27.35,
+   "joint": "elbow",
+   "to": 10,
+   "speed": 95
+  }
+ ]
+}

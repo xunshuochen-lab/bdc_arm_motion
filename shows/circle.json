@@ -1,0 +1,124 @@
+{
+ "title": "画圈",
+ "说明": "arm_test.py show --script ../shows/<文件>。每步：at 时刻 s、joint、to 目标角 °、speed °/s（平滑加减速），可选 accel、note。",
+ "accel": {
+  "shoulder_roll": 425,
+  "shoulder_pitch": 250,
+  "elbow": 350,
+  "upper_arm": 500,
+  "forearm": 500
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "elbow",
+   "to": 50,
+   "speed": 90,
+   "note": "弯肘"
+  },
+  {
+   "at": 0.3,
+   "joint": "shoulder_pitch",
+   "to": 20,
+   "speed": 70
+  },
+  {
+   "at": 1.2,
+   "joint": "shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 1.8,
+   "joint": "shoulder_pitch",
+   "to": -20,
+   "speed": 70,
+   "note": "画圈"
+  },
+  {
+   "at": 2.4,
+   "joint": "shoulder_roll",
+   "to": -30,
+   "speed": 100
+  },
+  {
+   "at": 3.0,
+   "joint": "shoulder_pitch",
+   "to": 20,
+   "speed": 70
+  },
+  {
+   "at": 3.6,
+   "joint": "shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 4.2,
+   "joint": "shoulder_pitch",
+   "to": -20,
+   "speed": 70
+  },
+  {
+   "at": 4.8,
+   "joint": "shoulder_roll",
+   "to": -30,
+   "speed": 100
+  },
+  {
+   "at": 5.4,
+   "joint": "shoulder_pitch",
+   "to": 20,
+   "speed": 70
+  },
+  {
+   "at": 6.0,
+   "joint": "shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 6.6,
+   "joint": "shoulder_pitch",
+   "to": -20,
+   "speed": 70
+  },
+  {
+   "at": 7.2,
+   "joint": "shoulder_roll",
+   "to": -30,
+   "speed": 100
+  },
+  {
+   "at": 7.8,
+   "joint": "shoulder_pitch",
+   "to": 20,
+   "speed": 70
+  },
+  {
+   "at": 8.4,
+   "joint": "shoulder_roll",
+   "to": 30,
+   "speed": 100
+  },
+  {
+   "at": 9.2,
+   "joint": "shoulder_pitch",
+   "to": 0,
+   "speed": 60,
+   "note": "收"
+  },
+  {
+   "at": 9.4,
+   "joint": "shoulder_roll",
+   "to": 0,
+   "speed": 100
+  },
+  {
+   "at": 9.8,
+   "joint": "elbow",
+   "to": 10,
+   "speed": 90
+  }
+ ]
+}

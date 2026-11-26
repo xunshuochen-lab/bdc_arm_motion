@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+# 姿态仿真（sim/show_sim.py、chest_random.py）
+mujoco
+imageio
+imageio-ffmpeg
+pillow

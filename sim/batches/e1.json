@@ -1,0 +1,12 @@
+[{"label": "对照（起步力 1500，0.06 s） s1", "script": "sweep_chest_mid", "set": "", "env": {"FITTED_SEED": "1"}},
+ {"label": "对照（起步力 1500，0.06 s） s2", "script": "sweep_chest_mid", "set": "", "env": {"FITTED_SEED": "2"}},
+ {"label": "起步力 750，其余靠积分 s1", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=750/100", "env": {"FITTED_SEED": "1"}},
+ {"label": "起步力 750，其余靠积分 s2", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=750/100", "env": {"FITTED_SEED": "2"}},
+ {"label": "起步力 300，其余靠积分 s1", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=300/50", "env": {"FITTED_SEED": "1"}},
+ {"label": "起步力 300，其余靠积分 s2", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=300/50", "env": {"FITTED_SEED": "2"}},
+ {"label": "起步力 0，卡住时全靠积分 s1", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=1/1", "env": {"FITTED_SEED": "1"}},
+ {"label": "起步力 0，卡住时全靠积分 s2", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=1/1", "env": {"FITTED_SEED": "2"}},
+ {"label": "起步力 0，积分一直不清 s1", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=1/1,a2_elbow.i_free=0", "env": {"FITTED_SEED": "1"}},
+ {"label": "起步力 0，积分一直不清 s2", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=1/1,a2_elbow.i_free=0", "env": {"FITTED_SEED": "2"}},
+ {"label": "起步力 750，积分一直不清 s1", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=750/100,a2_elbow.i_free=0", "env": {"FITTED_SEED": "1"}},
+ {"label": "起步力 750，积分一直不清 s2", "script": "sweep_chest_mid", "set": "a2_elbow.traj_stiction=750/100,a2_elbow.i_free=0", "env": {"FITTED_SEED": "2"}}]

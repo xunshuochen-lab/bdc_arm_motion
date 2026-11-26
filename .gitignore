@@ -1,0 +1,14 @@
+# 运行记录、仿真输出
+logs/
+sim/videos/
+sim/figs/
+shows/sim/_*_tmp.json
+analysis/**/*.pkl
+analysis/**/*_out.json
+
+# 分析仪厂家动态库（不随仓库发布）
+win/HCanbus.dll
+
+# Python
+__pycache__/
+*.pyc

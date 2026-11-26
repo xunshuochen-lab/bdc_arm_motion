@@ -1,0 +1,126 @@
+{
+ "title": "第二只手臂：挥手打招呼",
+ "说明": "arm_test.py show --arm 2 --script ../shows/arm2_wave.json。角度按 config/arm2（2026-10-29 换零位后）：垂下为 0，肩俯仰往外抬为正、肩滚转 + = 往前、肘 + = 弯。挥手姿势用户 2026-10-29 在 HCANView 读：肩滚转 +39、肩俯仰 +32、大臂 +42、小臂 −26、肘 107。肩部举到挥手姿势的同时肘一步弯到 107°（中途不停），再在 70～107° 之间连续摆（共 3 次半往返），最后肘一步伸直、其余关节收回。肘在 75°（旧坐标 80°）以上从静止往上起步要 3000 左右才拧得开、一松就冲到 200°/s，所以往上只从 70° 起步。",
+ "accel": {
+  "shoulder_roll": 300,
+  "shoulder_pitch": 300,
+  "elbow": 300,
+  "upper_arm": 300,
+  "forearm": 300
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "shoulder_pitch",
+   "to": 32,
+   "speed": 60,
+   "note": "举到挥手姿势"
+  },
+  {
+   "at": 0.2,
+   "joint": "forearm",
+   "to": -26,
+   "speed": 80
+  },
+  {
+   "at": 0.4,
+   "joint": "shoulder_roll",
+   "to": 39,
+   "speed": 60
+  },
+  {
+   "at": 0.6,
+   "joint": "upper_arm",
+   "to": 42,
+   "speed": 70
+  },
+  {
+   "at": 0.8,
+   "joint": "elbow",
+   "to": 107,
+   "speed": 90,
+   "note": "肘一步弯到 107°（中途不停：从 45° 静止再起步要 2900 才拧得开、冲到 170°/s）"
+  },
+  {
+   "at": 2.6,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 90,
+   "accel": 600,
+   "note": "挥手：70↔107 连续摆（往上都从 70° 起步，不在 75° 以上停下再往上）"
+  },
+  {
+   "at": 3.32,
+   "joint": "elbow",
+   "to": 107,
+   "speed": 90,
+   "accel": 600
+  },
+  {
+   "at": 4.04,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 90,
+   "accel": 600
+  },
+  {
+   "at": 4.76,
+   "joint": "elbow",
+   "to": 107,
+   "speed": 90,
+   "accel": 600
+  },
+  {
+   "at": 5.48,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 90,
+   "accel": 600
+  },
+  {
+   "at": 6.2,
+   "joint": "elbow",
+   "to": 107,
+   "speed": 90,
+   "accel": 600
+  },
+  {
+   "at": 6.92,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 90,
+   "accel": 600
+  },
+  {
+   "at": 7.64,
+   "joint": "elbow",
+   "to": 10,
+   "speed": 90,
+   "note": "收手：肘一步伸直（中途不停）"
+  },
+  {
+   "at": 7.84,
+   "joint": "upper_arm",
+   "to": 0,
+   "speed": 70
+  },
+  {
+   "at": 7.94,
+   "joint": "forearm",
+   "to": 0,
+   "speed": 80
+  },
+  {
+   "at": 8.04,
+   "joint": "shoulder_roll",
+   "to": 0,
+   "speed": 60
+  },
+  {
+   "at": 8.44,
+   "joint": "shoulder_pitch",
+   "to": 10,
+   "speed": 60
+  }
+ ]
+}

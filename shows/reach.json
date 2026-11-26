@@ -1,0 +1,139 @@
+{
+ "title": "伸手收回",
+ "说明": "arm_test.py show --script ../shows/<文件>。每步：at 时刻 s、joint、to 目标角 °、speed °/s（平滑加减速），可选 accel、note。",
+ "accel": {
+  "shoulder_roll": 425,
+  "shoulder_pitch": 250,
+  "elbow": 350,
+  "upper_arm": 500,
+  "forearm": 500
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "elbow",
+   "to": 70,
+   "speed": 90,
+   "note": "收拢"
+  },
+  {
+   "at": 0.3,
+   "joint": "shoulder_pitch",
+   "to": -20,
+   "speed": 60
+  },
+  {
+   "at": 1.8,
+   "joint": "shoulder_pitch",
+   "to": 20,
+   "speed": 80,
+   "note": "伸出去"
+  },
+  {
+   "at": 2.0,
+   "joint": "elbow",
+   "to": 20,
+   "speed": 90
+  },
+  {
+   "at": 2.3,
+   "joint": "forearm",
+   "to": 35,
+   "speed": 80
+  },
+  {
+   "at": 4.0,
+   "joint": "elbow",
+   "to": 60,
+   "speed": 90,
+   "note": "收回来"
+  },
+  {
+   "at": 4.3,
+   "joint": "shoulder_pitch",
+   "to": -15,
+   "speed": 70
+  },
+  {
+   "at": 4.5,
+   "joint": "forearm",
+   "to": -20,
+   "speed": 80
+  },
+  {
+   "at": 4.6,
+   "joint": "upper_arm",
+   "to": 25,
+   "speed": 80
+  },
+  {
+   "at": 6.3,
+   "joint": "shoulder_pitch",
+   "to": 25,
+   "speed": 80,
+   "note": "再伸"
+  },
+  {
+   "at": 6.5,
+   "joint": "elbow",
+   "to": 25,
+   "speed": 90
+  },
+  {
+   "at": 6.6,
+   "joint": "upper_arm",
+   "to": -25,
+   "speed": 80
+  },
+  {
+   "at": 6.8,
+   "joint": "forearm",
+   "to": 20,
+   "speed": 80
+  },
+  {
+   "at": 8.6,
+   "joint": "shoulder_roll",
+   "to": 25,
+   "speed": 100,
+   "note": "左右看看"
+  },
+  {
+   "at": 9.7,
+   "joint": "shoulder_roll",
+   "to": -25,
+   "speed": 100
+  },
+  {
+   "at": 10.9,
+   "joint": "shoulder_roll",
+   "to": 0,
+   "speed": 100
+  },
+  {
+   "at": 11.5,
+   "joint": "shoulder_pitch",
+   "to": 0,
+   "speed": 60
+  },
+  {
+   "at": 11.7,
+   "joint": "upper_arm",
+   "to": 0,
+   "speed": 80
+  },
+  {
+   "at": 11.8,
+   "joint": "forearm",
+   "to": 0,
+   "speed": 80
+  },
+  {
+   "at": 12.5,
+   "joint": "elbow",
+   "to": 10,
+   "speed": 90,
+   "note": "收手"
+  }
+ ]
+}

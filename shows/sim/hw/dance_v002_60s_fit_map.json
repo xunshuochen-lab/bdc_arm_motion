@@ -1,0 +1,855 @@
+{
+ "title": "dance_v002_60s_fit（动作数据转换）（实机：第二只肩俯仰已换算）",
+ "说明": "csv_to_show.py 从 dancing_routine_V002_002__A413_real.csv 转换（60 帧/s，实机角度 = 符号 × CSV，右手 = 第二只、左手 = 第四只；关键帧误差 4°，加速度 按关节，开头 2 s 走到起始姿势）。 sim/to_hw.py：第二只肩俯仰按 config/arm2/pitch_map.json 换成读数（同 show_merge.py --a2-pitch-map）。",
+ "a2_pitch_map": true,
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 1000,
+  "a2_elbow": 1500,
+  "a2_forearm": 2500,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_upper_arm": 1300,
+  "a4_elbow": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_shoulder_roll",
+   "to": 3.3,
+   "speed": 40,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.7,
+   "speed": 27.9,
+   "note": "到起始姿势",
+   "accel": 621
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 15.8,
+   "speed": 50,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_forearm",
+   "to": 5.7,
+   "speed": 50,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_shoulder_roll",
+   "to": -5.4,
+   "speed": 40,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.0,
+   "speed": 45,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 45,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 21.3,
+   "speed": 50,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_forearm",
+   "to": 5.1,
+   "speed": 50,
+   "note": "到起始姿势"
+  },
+  {
+   "at": 2.0,
+   "joint": "a2_shoulder_roll",
+   "to": 85.9,
+   "speed": 40.8
+  },
+  {
+   "at": 3.08,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 42.3
+  },
+  {
+   "at": 3.1,
+   "joint": "a2_shoulder_pitch",
+   "to": 59.3,
+   "speed": 65.9,
+   "accel": 893
+  },
+  {
+   "at": 3.18,
+   "joint": "a4_shoulder_pitch",
+   "to": 68.1,
+   "speed": 61.6
+  },
+  {
+   "at": 3.58,
+   "joint": "a4_upper_arm",
+   "to": 27.2,
+   "speed": 160,
+   "note": "要 198°/s，压到上限 160°/s，晚到 0.03 s"
+  },
+  {
+   "at": 3.85,
+   "joint": "a2_elbow",
+   "to": 37.4,
+   "speed": 110.0,
+   "note": "提到下限 110°/s"
+  },
+  {
+   "at": 4.17,
+   "joint": "a2_shoulder_roll",
+   "to": 13.6,
+   "speed": 61.9
+  },
+  {
+   "at": 4.17,
+   "joint": "a2_elbow",
+   "to": 14.0,
+   "speed": 60.4
+  },
+  {
+   "at": 4.26,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.1,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 4.35,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.7,
+   "speed": 54.5,
+   "accel": 893
+  },
+  {
+   "at": 4.47,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 93.3
+  },
+  {
+   "at": 4.66,
+   "joint": "a4_shoulder_roll",
+   "to": 51.3,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 4.69,
+   "joint": "a4_elbow",
+   "to": 99.7,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 5.51,
+   "joint": "a2_shoulder_roll",
+   "to": 65.1,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 5.68,
+   "joint": "a2_elbow",
+   "to": 110.0,
+   "speed": 114.0
+  },
+  {
+   "at": 5.83,
+   "joint": "a4_upper_arm",
+   "to": -35.0,
+   "speed": 116.6
+  },
+  {
+   "at": 6.21,
+   "joint": "a2_forearm",
+   "to": -7.8,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 6.88,
+   "joint": "a4_elbow",
+   "to": 42.5,
+   "speed": 52.7
+  },
+  {
+   "at": 6.96,
+   "joint": "a4_shoulder_roll",
+   "to": -4.2,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 7.3,
+   "joint": "a2_elbow",
+   "to": 50.0,
+   "speed": 90.0,
+   "note": "要 94°/s，压到上限 90°/s，晚到 -0.01 s 第二只肘避开紧段 51～62°"
+  },
+  {
+   "at": 7.41,
+   "joint": "a2_forearm",
+   "to": 7.2,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 7.59,
+   "joint": "a2_shoulder_roll",
+   "to": 5.3,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 7.6,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 116.6
+  },
+  {
+   "at": 7.75,
+   "joint": "a2_shoulder_pitch",
+   "to": 23.1,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 7.76,
+   "joint": "a4_shoulder_pitch",
+   "to": 33.1,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 8.64,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 50.0,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 8.72,
+   "joint": "a2_shoulder_pitch",
+   "to": 17.9,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 8.81,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 9.18,
+   "joint": "a4_shoulder_pitch",
+   "to": 73.7,
+   "speed": 67.5
+  },
+  {
+   "at": 9.23,
+   "joint": "a2_shoulder_pitch",
+   "to": 59.3,
+   "speed": 60.4,
+   "accel": 1025
+  },
+  {
+   "at": 9.47,
+   "joint": "a4_upper_arm",
+   "to": -35.0,
+   "speed": 116.6
+  },
+  {
+   "at": 9.49,
+   "joint": "a4_elbow",
+   "to": 10.1,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 9.82,
+   "joint": "a2_shoulder_roll",
+   "to": 82.9,
+   "speed": 160,
+   "note": "要 201°/s，压到上限 160°/s，晚到 0.04 s"
+  },
+  {
+   "at": 9.9,
+   "joint": "a4_shoulder_roll",
+   "to": 84.8,
+   "speed": 133.1
+  },
+  {
+   "at": 10.4,
+   "joint": "a2_shoulder_roll",
+   "to": 10.6,
+   "speed": 43.7
+  },
+  {
+   "at": 10.6,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 150,
+   "note": "要 256°/s，压到上限 150°/s，晚到 0.14 s"
+  },
+  {
+   "at": 10.83,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.7,
+   "speed": 60.7,
+   "accel": 893
+  },
+  {
+   "at": 10.9,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 116.6
+  },
+  {
+   "at": 11.03,
+   "joint": "a4_shoulder_roll",
+   "to": 6.4,
+   "speed": 150,
+   "note": "要 168°/s，压到上限 150°/s，晚到 0.05 s"
+  },
+  {
+   "at": 11.17,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.0,
+   "speed": 85.7,
+   "note": "等肩滚转回到 ±30°"
+  },
+  {
+   "at": 11.29,
+   "joint": "a4_upper_arm",
+   "to": -9.5,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 11.85,
+   "joint": "a4_upper_arm",
+   "to": -35.0,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 12.22,
+   "joint": "a4_shoulder_roll",
+   "to": 27.8,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 12.29,
+   "joint": "a2_shoulder_roll",
+   "to": 56.0,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 12.32,
+   "joint": "a2_elbow",
+   "to": 110.0,
+   "speed": 110.0,
+   "note": "提到下限 110°/s"
+  },
+  {
+   "at": 12.52,
+   "joint": "a4_elbow",
+   "to": 110.0,
+   "speed": 113.7
+  },
+  {
+   "at": 12.84,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.2,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 12.97,
+   "joint": "a2_forearm",
+   "to": -10.2,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 13.78,
+   "joint": "a4_elbow",
+   "to": 23.7,
+   "speed": 50.2
+  },
+  {
+   "at": 13.89,
+   "joint": "a2_shoulder_roll",
+   "to": -0.5,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 14.13,
+   "joint": "a2_elbow",
+   "to": 10.1,
+   "speed": 50.0,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 14.13,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 116.6
+  },
+  {
+   "at": 14.59,
+   "joint": "a4_shoulder_roll",
+   "to": -30.0,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 14.65,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.0,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 14.68,
+   "joint": "a2_shoulder_pitch",
+   "to": 9.7,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 15.09,
+   "joint": "a2_forearm",
+   "to": 8.6,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 15.29,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.8,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 15.67,
+   "joint": "a2_shoulder_roll",
+   "to": 76.8,
+   "speed": 67.4
+  },
+  {
+   "at": 15.8,
+   "joint": "a2_shoulder_pitch",
+   "to": 59.3,
+   "speed": 79.7,
+   "accel": 894
+  },
+  {
+   "at": 15.97,
+   "joint": "a4_shoulder_pitch",
+   "to": 73.8,
+   "speed": 85.9
+  },
+  {
+   "at": 16.25,
+   "joint": "a4_upper_arm",
+   "to": 66.5,
+   "speed": 107.7
+  },
+  {
+   "at": 16.8,
+   "joint": "a4_shoulder_roll",
+   "to": -55.0,
+   "speed": 150,
+   "note": "要 173°/s，压到上限 150°/s，晚到 0.13 s"
+  },
+  {
+   "at": 16.93,
+   "joint": "a2_shoulder_roll",
+   "to": 2.0,
+   "speed": 53.5
+  },
+  {
+   "at": 17.02,
+   "joint": "a4_upper_arm",
+   "to": -2.8,
+   "speed": 76.4
+  },
+  {
+   "at": 17.13,
+   "joint": "a4_shoulder_roll",
+   "to": -30.8,
+   "speed": 150,
+   "note": "要 170°/s，压到上限 150°/s，晚到 0.14 s"
+  },
+  {
+   "at": 17.47,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.7,
+   "speed": 67.3,
+   "accel": 893
+  },
+  {
+   "at": 17.74,
+   "joint": "a4_shoulder_roll",
+   "to": 44.2,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 17.81,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.0,
+   "speed": 63.8,
+   "note": "等肩滚转回到 ±30°"
+  },
+  {
+   "at": 18.7,
+   "joint": "a2_shoulder_roll",
+   "to": 54.2,
+   "speed": 42.9
+  },
+  {
+   "at": 18.92,
+   "joint": "a2_elbow",
+   "to": 110.0,
+   "speed": 147.5
+  },
+  {
+   "at": 19.03,
+   "joint": "a4_upper_arm",
+   "to": -35.0,
+   "speed": 117.5
+  },
+  {
+   "at": 19.05,
+   "joint": "a4_elbow",
+   "to": 90.3,
+   "speed": 99.8
+  },
+  {
+   "at": 19.69,
+   "joint": "a2_forearm",
+   "to": -8.0,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 20.23,
+   "joint": "a4_elbow",
+   "to": 25.6,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 20.31,
+   "joint": "a2_shoulder_roll",
+   "to": -2.9,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 20.47,
+   "joint": "a2_shoulder_pitch",
+   "to": 9.8,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 20.48,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 130.7,
+   "note": "加速度 1200 不够，晚到 0.15 s"
+  },
+  {
+   "at": 20.5,
+   "joint": "a2_elbow",
+   "to": 13.9,
+   "speed": 77.0
+  },
+  {
+   "at": 20.71,
+   "joint": "a2_forearm",
+   "to": 6.6,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 20.72,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 116.6
+  },
+  {
+   "at": 20.75,
+   "joint": "a4_shoulder_pitch",
+   "to": 28.4,
+   "speed": 45,
+   "note": "提到下限 45°/s 等肩滚转回到 ±30°"
+  },
+  {
+   "at": 20.83,
+   "joint": "a4_shoulder_roll",
+   "to": -9.7,
+   "speed": 54.4
+  },
+  {
+   "at": 21.48,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.7,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 21.77,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 22.07,
+   "joint": "a2_shoulder_roll",
+   "to": 102.4,
+   "speed": 88.3
+  },
+  {
+   "at": 22.15,
+   "joint": "a4_shoulder_pitch",
+   "to": 73.1,
+   "speed": 85.9
+  },
+  {
+   "at": 22.2,
+   "joint": "a2_shoulder_pitch",
+   "to": 59.0,
+   "speed": 74.0,
+   "accel": 926
+  },
+  {
+   "at": 22.57,
+   "joint": "a4_forearm",
+   "to": -8.0,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 22.68,
+   "joint": "a4_upper_arm",
+   "to": -35.0,
+   "speed": 116.6
+  },
+  {
+   "at": 22.97,
+   "joint": "a4_shoulder_roll",
+   "to": 90.0,
+   "speed": 150,
+   "note": "要 268°/s，压到上限 150°/s，晚到 0.12 s"
+  },
+  {
+   "at": 23.4,
+   "joint": "a2_shoulder_roll",
+   "to": 13.4,
+   "speed": 88.8
+  },
+  {
+   "at": 23.48,
+   "joint": "a4_shoulder_roll",
+   "to": 4.5,
+   "speed": 65.4
+  },
+  {
+   "at": 23.9,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.7,
+   "speed": 43.8,
+   "accel": 892
+  },
+  {
+   "at": 24.08,
+   "joint": "a4_upper_arm",
+   "to": -10.8,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 24.62,
+   "joint": "a4_shoulder_pitch",
+   "to": 19.6,
+   "speed": 69.3,
+   "note": "等肩滚转回到 ±30°"
+  },
+  {
+   "at": 24.63,
+   "joint": "a2_shoulder_roll",
+   "to": 61.3,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 24.8,
+   "joint": "a4_upper_arm",
+   "to": -35.0,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 25.18,
+   "joint": "a2_elbow",
+   "to": 110.0,
+   "speed": 110.0,
+   "note": "提到下限 110°/s"
+  },
+  {
+   "at": 25.19,
+   "joint": "a4_shoulder_roll",
+   "to": 36.4,
+   "speed": 40,
+   "note": "提到下限 40°/s"
+  },
+  {
+   "at": 25.43,
+   "joint": "a4_elbow",
+   "to": 104.2,
+   "speed": 84.2
+  },
+  {
+   "at": 25.77,
+   "joint": "a2_forearm",
+   "to": -14.2,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 26.63,
+   "joint": "a4_elbow",
+   "to": 22.9,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 27.12,
+   "joint": "a2_shoulder_pitch",
+   "to": 34.7,
+   "speed": 59.1,
+   "accel": 745
+  },
+  {
+   "at": 27.2,
+   "joint": "a2_shoulder_roll",
+   "to": 8.0,
+   "speed": 42.2
+  },
+  {
+   "at": 27.45,
+   "joint": "a4_upper_arm",
+   "to": -3.0,
+   "speed": 116.6
+  },
+  {
+   "at": 27.58,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 90.0,
+   "note": "要 166°/s，压到上限 90°/s，晚到 0.42 s"
+  },
+  {
+   "at": 27.58,
+   "joint": "a4_shoulder_roll",
+   "to": -9.6,
+   "speed": 44.9
+  },
+  {
+   "at": 27.66,
+   "joint": "a2_forearm",
+   "to": -2.2,
+   "speed": 50,
+   "note": "提到下限 50°/s"
+  },
+  {
+   "at": 27.72,
+   "joint": "a2_shoulder_pitch",
+   "to": 8.6,
+   "speed": 39.5,
+   "accel": 763
+  },
+  {
+   "at": 27.77,
+   "joint": "a4_shoulder_pitch",
+   "to": 42.0,
+   "speed": 45,
+   "note": "提到下限 45°/s 等肩滚转回到 ±30°"
+  },
+  {
+   "at": 27.96,
+   "joint": "a4_shoulder_pitch",
+   "to": 15.5,
+   "speed": 45,
+   "note": "提到下限 45°/s"
+  },
+  {
+   "at": 28.72,
+   "joint": "a2_shoulder_pitch",
+   "to": 13.2,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 28.8,
+   "joint": "a2_elbow",
+   "to": 31.6,
+   "speed": 110.0,
+   "note": "提到下限 110°/s"
+  },
+  {
+   "at": 29.33,
+   "joint": "a2_shoulder_pitch",
+   "to": 5.7,
+   "speed": 27.9,
+   "note": "提到下限 45°/s",
+   "accel": 621
+  },
+  {
+   "at": 31.57,
+   "joint": "a2_elbow",
+   "to": 14.4,
+   "speed": 50.0,
+   "note": "提到下限 50°/s"
+  }
+ ]
+}

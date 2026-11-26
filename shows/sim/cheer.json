@@ -1,0 +1,384 @@
+{
+ "title": "加油：左右交替出拳 → 双手举高摇",
+ "说明": "肩俯仰先到 30，两臂往前抬到出拳准备；左右交替快速出拳：一只手往前上方伸直（滚转 100、肘 20），另一只收到脸旁（滚转 60、肘 90）共 6 下；再两手一起往前上方举高（滚转 100），小臂快速来回转（摇手），收回。 由 sim/sim_shows.py 生成，只在仿真里看过（sim/show_sim.py）。",
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 700,
+  "a2_elbow": 1300,
+  "a2_upper_arm": 1300,
+  "a2_forearm": 1600,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_elbow": 1300,
+  "a4_upper_arm": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 45.0,
+   "speed": 136.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 45.0,
+   "speed": 136.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_upper_arm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_upper_arm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.1,
+   "joint": "a2_shoulder_pitch",
+   "to": 30.0,
+   "speed": 76.5
+  },
+  {
+   "at": 0.1,
+   "joint": "a4_shoulder_pitch",
+   "to": 30.0,
+   "speed": 76.5
+  },
+  {
+   "at": 0.58,
+   "joint": "a2_shoulder_roll",
+   "to": 60.0,
+   "speed": 119.0,
+   "note": "准备"
+  },
+  {
+   "at": 0.58,
+   "joint": "a4_shoulder_roll",
+   "to": 60.0,
+   "speed": 119.0
+  },
+  {
+   "at": 0.58,
+   "joint": "a2_elbow",
+   "to": 90.0,
+   "speed": 77.1
+  },
+  {
+   "at": 0.58,
+   "joint": "a4_elbow",
+   "to": 90.0,
+   "speed": 77.1
+  },
+  {
+   "at": 1.38,
+   "joint": "a2_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0,
+   "note": "加油！"
+  },
+  {
+   "at": 1.38,
+   "joint": "a2_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 2.16,
+   "joint": "a4_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0
+  },
+  {
+   "at": 2.16,
+   "joint": "a4_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 2.16,
+   "joint": "a2_shoulder_roll",
+   "to": 60.0,
+   "speed": 65.0
+  },
+  {
+   "at": 2.16,
+   "joint": "a2_elbow",
+   "to": 90.0,
+   "speed": 136.0
+  },
+  {
+   "at": 2.93,
+   "joint": "a2_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0,
+   "note": "加油！"
+  },
+  {
+   "at": 2.93,
+   "joint": "a2_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 2.93,
+   "joint": "a4_shoulder_roll",
+   "to": 60.0,
+   "speed": 65.0
+  },
+  {
+   "at": 2.93,
+   "joint": "a4_elbow",
+   "to": 90.0,
+   "speed": 136.0
+  },
+  {
+   "at": 3.7,
+   "joint": "a4_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0
+  },
+  {
+   "at": 3.7,
+   "joint": "a4_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 3.7,
+   "joint": "a2_shoulder_roll",
+   "to": 60.0,
+   "speed": 65.0
+  },
+  {
+   "at": 3.7,
+   "joint": "a2_elbow",
+   "to": 90.0,
+   "speed": 136.0
+  },
+  {
+   "at": 4.48,
+   "joint": "a2_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0,
+   "note": "加油！"
+  },
+  {
+   "at": 4.48,
+   "joint": "a2_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 4.48,
+   "joint": "a4_shoulder_roll",
+   "to": 60.0,
+   "speed": 65.0
+  },
+  {
+   "at": 4.48,
+   "joint": "a4_elbow",
+   "to": 90.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.25,
+   "joint": "a4_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0
+  },
+  {
+   "at": 5.25,
+   "joint": "a4_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.25,
+   "joint": "a2_shoulder_roll",
+   "to": 60.0,
+   "speed": 65.0
+  },
+  {
+   "at": 5.25,
+   "joint": "a2_elbow",
+   "to": 90.0,
+   "speed": 136.0
+  },
+  {
+   "at": 6.13,
+   "joint": "a2_shoulder_roll",
+   "to": 100.0,
+   "speed": 65.0,
+   "note": "耶～"
+  },
+  {
+   "at": 6.13,
+   "joint": "a2_elbow",
+   "to": 20.0,
+   "speed": 136.0
+  },
+  {
+   "at": 6.13,
+   "joint": "a2_forearm",
+   "to": 50.0,
+   "speed": 80.2
+  },
+  {
+   "at": 6.13,
+   "joint": "a4_forearm",
+   "to": 50.0,
+   "speed": 80.2
+  },
+  {
+   "at": 6.9,
+   "joint": "a2_forearm",
+   "to": -50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 6.9,
+   "joint": "a4_forearm",
+   "to": -50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 7.7,
+   "joint": "a2_forearm",
+   "to": 50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 7.7,
+   "joint": "a4_forearm",
+   "to": 50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 8.5,
+   "joint": "a2_forearm",
+   "to": -50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 8.5,
+   "joint": "a4_forearm",
+   "to": -50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 9.3,
+   "joint": "a2_forearm",
+   "to": 50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 9.3,
+   "joint": "a4_forearm",
+   "to": 50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 10.1,
+   "joint": "a2_forearm",
+   "to": -50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 10.1,
+   "joint": "a4_forearm",
+   "to": -50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 10.9,
+   "joint": "a2_forearm",
+   "to": 50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 10.9,
+   "joint": "a4_forearm",
+   "to": 50.0,
+   "speed": 170.0
+  },
+  {
+   "at": 11.8,
+   "joint": "a2_forearm",
+   "to": 0.0,
+   "speed": 62.5
+  },
+  {
+   "at": 11.8,
+   "joint": "a4_forearm",
+   "to": 0.0,
+   "speed": 62.5
+  },
+  {
+   "at": 11.8,
+   "joint": "a2_elbow",
+   "to": 40.0,
+   "speed": 60
+  },
+  {
+   "at": 11.8,
+   "joint": "a4_elbow",
+   "to": 40.0,
+   "speed": 60
+  },
+  {
+   "at": 11.8,
+   "joint": "a2_shoulder_roll",
+   "to": 30.0,
+   "speed": 98.0
+  },
+  {
+   "at": 11.8,
+   "joint": "a4_shoulder_roll",
+   "to": 30.0,
+   "speed": 98.0
+  },
+  {
+   "at": 12.68,
+   "joint": "a2_shoulder_roll",
+   "to": 0.0,
+   "speed": 119.0,
+   "note": "收回"
+  },
+  {
+   "at": 12.68,
+   "joint": "a4_shoulder_roll",
+   "to": 0.0,
+   "speed": 119.0
+  },
+  {
+   "at": 13.13,
+   "joint": "a2_shoulder_pitch",
+   "to": 10.0,
+   "speed": 76.5
+  },
+  {
+   "at": 13.13,
+   "joint": "a4_shoulder_pitch",
+   "to": 10.0,
+   "speed": 76.5
+  },
+  {
+   "at": 13.51,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 136.0
+  },
+  {
+   "at": 13.51,
+   "joint": "a4_elbow",
+   "to": 10.0,
+   "speed": 136.0
+  }
+ ]
+}

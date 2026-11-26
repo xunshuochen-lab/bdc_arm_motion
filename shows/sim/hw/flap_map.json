@@ -1,0 +1,408 @@
+{
+ "title": "小鸟扇翅膀（实机：第二只肩俯仰已换算）",
+ "说明": "肘微弯 30，两臂一起往外侧上下扇（肩俯仰 20↔70），小臂跟着翻；先慢扇两下再快扇四下，收回。 由 sim/sim_shows.py 生成，只在仿真里看过（sim/show_sim.py）。 sim/to_hw.py：第二只肩俯仰按 config/arm2/pitch_map.json 换成读数（同 show_merge.py --a2-pitch-map）。",
+ "a2_pitch_map": true,
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 700,
+  "a2_elbow": 1300,
+  "a2_upper_arm": 1300,
+  "a2_forearm": 1600,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_elbow": 1300,
+  "a4_upper_arm": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 30.0,
+   "speed": 114.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_shoulder_roll",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a2_upper_arm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 30.0,
+   "speed": 114.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_shoulder_roll",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_upper_arm",
+   "to": 0.0,
+   "speed": 30.0
+  },
+  {
+   "at": 0.1,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 45.0,
+   "note": "准备",
+   "accel": 435
+  },
+  {
+   "at": 0.1,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 72.5
+  },
+  {
+   "at": 0.61,
+   "joint": "a2_shoulder_pitch",
+   "to": 53.4,
+   "speed": 49.8,
+   "note": "慢慢扇～",
+   "accel": 646
+  },
+  {
+   "at": 0.61,
+   "joint": "a2_forearm",
+   "to": 40.0,
+   "speed": 42.8
+  },
+  {
+   "at": 0.61,
+   "joint": "a4_shoulder_pitch",
+   "to": 70.0,
+   "speed": 54.0
+  },
+  {
+   "at": 0.61,
+   "joint": "a4_forearm",
+   "to": 40.0,
+   "speed": 42.8
+  },
+  {
+   "at": 1.6,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 49.8,
+   "accel": 646
+  },
+  {
+   "at": 1.6,
+   "joint": "a2_forearm",
+   "to": -20.0,
+   "speed": 66.3
+  },
+  {
+   "at": 1.6,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 54.0
+  },
+  {
+   "at": 1.6,
+   "joint": "a4_forearm",
+   "to": -20.0,
+   "speed": 66.3
+  },
+  {
+   "at": 2.59,
+   "joint": "a2_shoulder_pitch",
+   "to": 53.4,
+   "speed": 49.8,
+   "accel": 646
+  },
+  {
+   "at": 2.59,
+   "joint": "a2_forearm",
+   "to": 40.0,
+   "speed": 66.3
+  },
+  {
+   "at": 2.59,
+   "joint": "a4_shoulder_pitch",
+   "to": 70.0,
+   "speed": 54.0
+  },
+  {
+   "at": 2.59,
+   "joint": "a4_forearm",
+   "to": 40.0,
+   "speed": 66.3
+  },
+  {
+   "at": 3.58,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 49.8,
+   "accel": 646
+  },
+  {
+   "at": 3.58,
+   "joint": "a2_forearm",
+   "to": -20.0,
+   "speed": 66.3
+  },
+  {
+   "at": 3.58,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 54.0
+  },
+  {
+   "at": 3.58,
+   "joint": "a4_forearm",
+   "to": -20.0,
+   "speed": 66.3
+  },
+  {
+   "at": 4.56,
+   "joint": "a2_shoulder_pitch",
+   "to": 53.4,
+   "speed": 83.1,
+   "note": "快扇！",
+   "accel": 646
+  },
+  {
+   "at": 4.56,
+   "joint": "a2_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 4.56,
+   "joint": "a4_shoulder_pitch",
+   "to": 70.0,
+   "speed": 90.0
+  },
+  {
+   "at": 4.56,
+   "joint": "a4_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 5.32,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 5.32,
+   "joint": "a2_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 5.32,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 90.0
+  },
+  {
+   "at": 5.32,
+   "joint": "a4_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 6.08,
+   "joint": "a2_shoulder_pitch",
+   "to": 53.4,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 6.08,
+   "joint": "a2_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 6.08,
+   "joint": "a4_shoulder_pitch",
+   "to": 70.0,
+   "speed": 90.0
+  },
+  {
+   "at": 6.08,
+   "joint": "a4_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 6.84,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 6.84,
+   "joint": "a2_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 6.84,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 90.0
+  },
+  {
+   "at": 6.84,
+   "joint": "a4_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 7.59,
+   "joint": "a2_shoulder_pitch",
+   "to": 53.4,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 7.59,
+   "joint": "a2_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 7.59,
+   "joint": "a4_shoulder_pitch",
+   "to": 70.0,
+   "speed": 90.0
+  },
+  {
+   "at": 7.59,
+   "joint": "a4_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 8.35,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 8.35,
+   "joint": "a2_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 8.35,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 90.0
+  },
+  {
+   "at": 8.35,
+   "joint": "a4_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 9.11,
+   "joint": "a2_shoulder_pitch",
+   "to": 53.4,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 9.11,
+   "joint": "a2_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 9.11,
+   "joint": "a4_shoulder_pitch",
+   "to": 70.0,
+   "speed": 90.0
+  },
+  {
+   "at": 9.11,
+   "joint": "a4_forearm",
+   "to": 40.0,
+   "speed": 93.8
+  },
+  {
+   "at": 9.86,
+   "joint": "a2_shoulder_pitch",
+   "to": 11.9,
+   "speed": 83.1,
+   "accel": 646
+  },
+  {
+   "at": 9.86,
+   "joint": "a2_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 9.86,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 90.0
+  },
+  {
+   "at": 9.86,
+   "joint": "a4_forearm",
+   "to": -20.0,
+   "speed": 93.8
+  },
+  {
+   "at": 10.92,
+   "joint": "a2_forearm",
+   "to": 0.0,
+   "speed": 126.5
+  },
+  {
+   "at": 10.92,
+   "joint": "a4_forearm",
+   "to": 0.0,
+   "speed": 126.5
+  },
+  {
+   "at": 11.24,
+   "joint": "a2_shoulder_pitch",
+   "to": 2.6,
+   "speed": 45.0,
+   "accel": 435
+  },
+  {
+   "at": 11.24,
+   "joint": "a4_shoulder_pitch",
+   "to": 10.0,
+   "speed": 72.5
+  },
+  {
+   "at": 11.55,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 114.0
+  },
+  {
+   "at": 11.55,
+   "joint": "a4_elbow",
+   "to": 10.0,
+   "speed": 114.0
+  }
+ ]
+}

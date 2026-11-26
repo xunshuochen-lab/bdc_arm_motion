@@ -1,0 +1,253 @@
+{
+ "title": "打招呼：挥手 → 两手一起挥（实机：第二只肩俯仰已换算）",
+ "说明": "右手抬到第二只实机挥手姿势，肘 70↔107 快挥三下（往上都从 70° 起步）；左手也抬起来，两只手反相一起挥两下，收回。 由 sim/sim_shows.py 生成，只在仿真里看过（sim/show_sim.py）。 sim/to_hw.py：第二只肩俯仰按 config/arm2/pitch_map.json 换成读数（同 show_merge.py --a2-pitch-map）。",
+ "a2_pitch_map": true,
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 700,
+  "a2_elbow": 1300,
+  "a2_upper_arm": 1300,
+  "a2_forearm": 1600,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_elbow": 1300,
+  "a4_upper_arm": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 30.0,
+   "speed": 114.0
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 30.0,
+   "speed": 114.0
+  },
+  {
+   "at": 0.1,
+   "joint": "a2_shoulder_pitch",
+   "to": 16.2,
+   "speed": 47.5,
+   "note": "举起右手",
+   "accel": 435
+  },
+  {
+   "at": 0.51,
+   "joint": "a2_shoulder_roll",
+   "to": 39.0,
+   "speed": 60
+  },
+  {
+   "at": 0.51,
+   "joint": "a2_upper_arm",
+   "to": 42.0,
+   "speed": 61.7
+  },
+  {
+   "at": 0.51,
+   "joint": "a2_forearm",
+   "to": -26.0,
+   "speed": 40
+  },
+  {
+   "at": 0.51,
+   "joint": "a2_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 1.33,
+   "joint": "a2_elbow",
+   "to": 70.0,
+   "speed": 136.0,
+   "note": "你好！"
+  },
+  {
+   "at": 1.81,
+   "joint": "a2_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 2.29,
+   "joint": "a2_elbow",
+   "to": 70.0,
+   "speed": 136.0
+  },
+  {
+   "at": 2.78,
+   "joint": "a2_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 3.26,
+   "joint": "a2_elbow",
+   "to": 70.0,
+   "speed": 136.0
+  },
+  {
+   "at": 3.74,
+   "joint": "a2_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 3.82,
+   "joint": "a4_shoulder_pitch",
+   "to": 32.0,
+   "speed": 76.5,
+   "note": "大家好！"
+  },
+  {
+   "at": 4.22,
+   "joint": "a2_elbow",
+   "to": 70.0,
+   "speed": 136.0
+  },
+  {
+   "at": 4.23,
+   "joint": "a4_shoulder_roll",
+   "to": 39.0,
+   "speed": 60
+  },
+  {
+   "at": 4.23,
+   "joint": "a4_upper_arm",
+   "to": 42.0,
+   "speed": 61.7
+  },
+  {
+   "at": 4.23,
+   "joint": "a4_forearm",
+   "to": -26.0,
+   "speed": 40
+  },
+  {
+   "at": 4.23,
+   "joint": "a4_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 4.7,
+   "joint": "a2_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.0,
+   "joint": "a4_elbow",
+   "to": 70.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.18,
+   "joint": "a2_elbow",
+   "to": 70.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.48,
+   "joint": "a4_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.66,
+   "joint": "a2_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 5.96,
+   "joint": "a4_elbow",
+   "to": 70.0,
+   "speed": 136.0
+  },
+  {
+   "at": 6.44,
+   "joint": "a4_elbow",
+   "to": 107.0,
+   "speed": 136.0
+  },
+  {
+   "at": 7.13,
+   "joint": "a2_upper_arm",
+   "to": 0.0,
+   "speed": 76.8,
+   "note": "收回"
+  },
+  {
+   "at": 7.13,
+   "joint": "a2_forearm",
+   "to": 0.0,
+   "speed": 42.5
+  },
+  {
+   "at": 7.13,
+   "joint": "a2_elbow",
+   "to": 45.0,
+   "speed": 136.0
+  },
+  {
+   "at": 7.13,
+   "joint": "a4_upper_arm",
+   "to": 0.0,
+   "speed": 76.8
+  },
+  {
+   "at": 7.13,
+   "joint": "a4_forearm",
+   "to": 0.0,
+   "speed": 42.5
+  },
+  {
+   "at": 7.13,
+   "joint": "a4_elbow",
+   "to": 45.0,
+   "speed": 136.0
+  },
+  {
+   "at": 7.28,
+   "joint": "a2_shoulder_roll",
+   "to": 0.0,
+   "speed": 119.0
+  },
+  {
+   "at": 7.28,
+   "joint": "a4_shoulder_roll",
+   "to": 0.0,
+   "speed": 119.0
+  },
+  {
+   "at": 7.8,
+   "joint": "a2_shoulder_pitch",
+   "to": 2.6,
+   "speed": 47.5,
+   "accel": 435
+  },
+  {
+   "at": 7.8,
+   "joint": "a4_shoulder_pitch",
+   "to": 10.0,
+   "speed": 76.5
+  },
+  {
+   "at": 8.21,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 136.0
+  },
+  {
+   "at": 8.21,
+   "joint": "a4_elbow",
+   "to": 10.0,
+   "speed": 136.0
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "title": "对角度：一次动一个关节",
+ "说明": "两只手同时（镜像）一次只动一个关节、每个停 1.5 s：肘 +70 → 肩俯仰 +50 → 肩滚转 +40（肩俯仰 25）→ 肘 80 时大臂 +40 → 小臂 +45。实机跑它，同时看仿真视频：方向不对 = show_sim.py 的 MAP 符号反了；幅度不对 = 零位或减速比。 由 sim/sim_shows.py 生成，只在仿真里看过（sim/show_sim.py）。",
+ "accel": {
+  "a2_shoulder_roll": 1200,
+  "a2_shoulder_pitch": 700,
+  "a2_elbow": 1300,
+  "a2_upper_arm": 1300,
+  "a2_forearm": 1600,
+  "a4_shoulder_roll": 1200,
+  "a4_shoulder_pitch": 700,
+  "a4_elbow": 1300,
+  "a4_upper_arm": 1300,
+  "a4_forearm": 1600
+ },
+ "steps": [
+  {
+   "at": 0.0,
+   "joint": "a2_elbow",
+   "to": 30.0,
+   "speed": 112.0,
+   "note": "零位：两手垂下（肩俯仰、肘 +10），肘先弯到 30"
+  },
+  {
+   "at": 0.0,
+   "joint": "a4_elbow",
+   "to": 30.0,
+   "speed": 112.0
+  },
+  {
+   "at": 1.5,
+   "joint": "a2_elbow",
+   "to": 70.0,
+   "speed": 112.0,
+   "note": "肘 +70：小臂往前弯起来"
+  },
+  {
+   "at": 1.5,
+   "joint": "a4_elbow",
+   "to": 70.0,
+   "speed": 112.0
+  },
+  {
+   "at": 3.53,
+   "joint": "a2_elbow",
+   "to": 30.0,
+   "speed": 112.0
+  },
+  {
+   "at": 3.53,
+   "joint": "a4_elbow",
+   "to": 30.0,
+   "speed": 112.0
+  },
+  {
+   "at": 4.66,
+   "joint": "a2_shoulder_pitch",
+   "to": 50.0,
+   "speed": 63.0,
+   "note": "肩俯仰 +50：往外侧抬（离开身体）"
+  },
+  {
+   "at": 4.66,
+   "joint": "a4_shoulder_pitch",
+   "to": 50.0,
+   "speed": 63.0
+  },
+  {
+   "at": 6.97,
+   "joint": "a2_shoulder_pitch",
+   "to": 25.0,
+   "speed": 63.0
+  },
+  {
+   "at": 6.97,
+   "joint": "a4_shoulder_pitch",
+   "to": 25.0,
+   "speed": 63.0
+  },
+  {
+   "at": 8.15,
+   "joint": "a2_shoulder_roll",
+   "to": 40.0,
+   "speed": 98.0,
+   "note": "肩滚转 +40：整只手往前抬（肩俯仰停在 25）"
+  },
+  {
+   "at": 8.15,
+   "joint": "a4_shoulder_roll",
+   "to": 40.0,
+   "speed": 98.0
+  },
+  {
+   "at": 10.22,
+   "joint": "a2_shoulder_roll",
+   "to": 0.0,
+   "speed": 98.0
+  },
+  {
+   "at": 10.22,
+   "joint": "a4_shoulder_roll",
+   "to": 0.0,
+   "speed": 98.0
+  },
+  {
+   "at": 11.39,
+   "joint": "a2_elbow",
+   "to": 80.0,
+   "speed": 112.0,
+   "note": "肘弯到 80（准备看大臂、小臂）"
+  },
+  {
+   "at": 11.39,
+   "joint": "a4_elbow",
+   "to": 80.0,
+   "speed": 112.0
+  },
+  {
+   "at": 13.51,
+   "joint": "a2_upper_arm",
+   "to": 40.0,
+   "speed": 105.0,
+   "note": "大臂 +40：小臂往外转（手离开身体）"
+  },
+  {
+   "at": 13.51,
+   "joint": "a4_upper_arm",
+   "to": 40.0,
+   "speed": 105.0
+  },
+  {
+   "at": 15.55,
+   "joint": "a2_upper_arm",
+   "to": 0.0,
+   "speed": 105.0
+  },
+  {
+   "at": 15.55,
+   "joint": "a4_upper_arm",
+   "to": 0.0,
+   "speed": 105.0
+  },
+  {
+   "at": 16.7,
+   "joint": "a2_forearm",
+   "to": 45.0,
+   "speed": 140.0,
+   "note": "小臂 +45：手往外转"
+  },
+  {
+   "at": 16.7,
+   "joint": "a4_forearm",
+   "to": 45.0,
+   "speed": 140.0
+  },
+  {
+   "at": 18.69,
+   "joint": "a2_forearm",
+   "to": 0.0,
+   "speed": 140.0
+  },
+  {
+   "at": 18.69,
+   "joint": "a4_forearm",
+   "to": 0.0,
+   "speed": 140.0
+  },
+  {
+   "at": 20.09,
+   "joint": "a2_elbow",
+   "to": 45.0,
+   "speed": 112.0,
+   "note": "收回"
+  },
+  {
+   "at": 20.09,
+   "joint": "a4_elbow",
+   "to": 45.0,
+   "speed": 112.0
+  },
+  {
+   "at": 20.58,
+   "joint": "a2_shoulder_pitch",
+   "to": 10.0,
+   "speed": 63.0
+  },
+  {
+   "at": 20.58,
+   "joint": "a4_shoulder_pitch",
+   "to": 10.0,
+   "speed": 63.0
+  },
+  {
+   "at": 20.89,
+   "joint": "a2_elbow",
+   "to": 10.0,
+   "speed": 112.0
+  },
+  {
+   "at": 20.89,
+   "joint": "a4_elbow",
+   "to": 10.0,
+   "speed": 112.0
+  }
+ ]
+}
